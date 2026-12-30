@@ -1,0 +1,23 @@
+﻿tevildo_mouser_modifier = {
+	icon = prowess_positive
+	prowess = 1
+	intrigue = 1
+}
+tevildo_thane_modifier = {
+	icon = dread_positive
+	intrigue = 2
+	dread_baseline_add = 10
+}
+tevildo_hound_modifier = {
+	icon = prowess_positive
+	prowess = 2
+}
+tevildo_watched_modifier = {
+	icon = intrigue_positive
+	intrigue = 1
+}
+tevildo_keeper_modifier = {
+	icon = cat_positive
+	intrigue = 2
+	dread_baseline_add = 10
+}

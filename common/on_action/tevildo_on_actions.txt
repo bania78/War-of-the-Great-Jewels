@@ -1,0 +1,56 @@
+﻿# Tevildo: one chance a year (one a season for a captive of Angband); most years nothing happens.
+# 5468 is F.A. 465 on the Realms in Exile calendar, the year Huan breaks him.
+random_yearly_playable_pulse = { on_actions = { tevildo_yearly tevildo_more } }
+quarterly_playable_pulse = { on_actions = { tevildo_captive } }
+yearly_global_pulse = { on_actions = { tevildo_fall tevildo_keeper } }
+on_game_start_after_lobby = { on_actions = { tevildo_keeper } }
+
+tevildo_more = {
+	trigger = { is_ai = no current_year < 5468 }
+	random_events = {
+		chance_of_no_event = { value = 85 }
+		100 = tevildo.7
+		100 = tevildo.8
+	}
+}
+tevildo_fall = {
+	trigger = { current_year >= 5468 NOT = { has_global_variable = tevildo_fallen } }
+	effect = {
+		set_global_variable = { name = tevildo_fallen value = yes }
+		every_player = { trigger_event = { id = tevildo.6 days = { 5 60 } } }
+	}
+}
+tevildo_yearly = {
+	trigger = { is_ai = no current_year < 5468 }
+	random_events = {
+		chance_of_no_event = { value = 88 }
+		100 = tevildo.2
+		100 = tevildo.3
+		100 = tevildo.4
+	}
+}
+tevildo_captive = {
+	trigger = { is_ai = no is_imprisoned = yes current_year < 5468 }
+	random_events = {
+		chance_of_no_event = { value = 60 }
+		100 = tevildo.1
+	}
+}
+tevildo_keeper = {
+	effect = {
+		character:lineofsauron ?= {
+			if = {
+				limit = { is_alive = yes current_year < 5468 NOT = { has_character_modifier = tevildo_keeper_modifier } }
+				add_character_modifier = tevildo_keeper_modifier
+			}
+			else_if = {
+				limit = { current_year >= 5468 has_character_modifier = tevildo_keeper_modifier }
+				remove_character_modifier = tevildo_keeper_modifier
+			}
+			if = {
+				limit = { is_ai = no has_character_modifier = tevildo_keeper_modifier }
+				trigger_event = { id = tevildo.5 days = { 20 200 } }
+			}
+		}
+	}
+}

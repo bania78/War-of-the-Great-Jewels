@@ -1,0 +1,3 @@
+﻿tevildo_dined_opinion = {
+	opinion = 15
+}

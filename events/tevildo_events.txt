@@ -1,0 +1,213 @@
+﻿# Tevildo Prince of Cats and his thanes (The Tale of Tinuviel, The Book of Lost Tales II).
+# Small flavour events, each once per character, players only, and none new after the year Huan breaks him (F.A. 465).
+namespace = tevildo
+
+
+tevildo.1 = {
+	type = character_event
+	title = tevildo.1.t
+	desc = tevildo.1.desc
+	theme = prison
+	left_portrait = { character = root animation = worry }
+	trigger = {
+		is_ai = no
+		NOT = { has_character_flag = tevildo_1 }
+		is_imprisoned = yes
+		OR = { is_imprisoned_by = character:bel26_melkor is_imprisoned_by = character:lineofsauron }
+	}
+	immediate = { add_character_flag = tevildo_1 }
+	option = {
+		name = tevildo.1.a
+		add_character_modifier = { modifier = tevildo_mouser_modifier years = 10 }
+		add_stress = 10
+	}
+	option = {
+		name = tevildo.1.b
+		add_prestige = 150
+		add_stress = 30
+	}
+}
+
+tevildo.2 = {
+	type = character_event
+	title = tevildo.2.t
+	desc = tevildo.2.desc
+	theme = intrigue
+	left_portrait = { character = root animation = scheme }
+	trigger = {
+		is_ai = no
+		NOT = { has_character_flag = tevildo_2 }
+		is_imprisoned = no
+		is_landed = yes
+		faith_is_evil = yes
+		is_in_valinor = no
+	}
+	immediate = { add_character_flag = tevildo_2 }
+	option = {
+		name = tevildo.2.a
+		add_character_modifier = { modifier = tevildo_thane_modifier years = 25 }
+	}
+	option = {
+		name = tevildo.2.b
+		add_prestige = 50
+	}
+}
+
+tevildo.3 = {
+	type = character_event
+	title = tevildo.3.t
+	desc = tevildo.3.desc
+	theme = pet
+	left_portrait = { character = root animation = disbelief }
+	trigger = {
+		is_ai = no
+		NOT = { has_character_flag = tevildo_3 }
+		is_imprisoned = no
+		has_character_modifier = dog_story_modifier
+		faith_is_good = yes
+		is_in_valinor = no
+	}
+	immediate = { add_character_flag = tevildo_3 }
+	option = {
+		name = tevildo.3.a
+		add_prestige = 100
+		add_character_modifier = { modifier = tevildo_hound_modifier years = 10 }
+	}
+	option = {
+		name = tevildo.3.b
+		add_intrigue_lifestyle_xp = 500
+	}
+}
+
+tevildo.4 = {
+	type = character_event
+	title = tevildo.4.t
+	desc = tevildo.4.desc
+	theme = pet
+	left_portrait = { character = root animation = happiness }
+	trigger = {
+		is_ai = no
+		NOT = { has_character_flag = tevildo_4 }
+		is_imprisoned = no
+		has_character_modifier = cat_story_modifier
+		is_in_valinor = no
+	}
+	immediate = { add_character_flag = tevildo_4 }
+	option = {
+		name = tevildo.4.a
+		add_stress = -15
+	}
+	option = {
+		name = tevildo.4.b
+		add_character_modifier = { modifier = tevildo_watched_modifier years = 5 }
+	}
+}
+# The year Huan breaks Tevildo: told to every player, once. A thane by the fire dwindles into an ordinary cat
+# (a real pet, through the base game's own pet story).
+tevildo.6 = {
+	type = character_event
+	title = tevildo.6.t
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { has_character_modifier = tevildo_thane_modifier } desc = tevildo.6.desc_thane }
+			desc = tevildo.6.desc
+		}
+	}
+	theme = pet
+	left_portrait = { character = root animation = disbelief }
+	trigger = { is_ai = no }
+	option = {
+		name = tevildo.6.a
+		if = {
+			limit = { has_character_modifier = tevildo_thane_modifier }
+			remove_character_modifier = tevildo_thane_modifier
+			if = {
+				limit = { NOT = { has_character_modifier = cat_story_modifier } }
+				start_cat_story_cycle_effect = yes
+			}
+		}
+	}
+}
+
+# What the thane by the fire has overheard.
+tevildo.7 = {
+	type = character_event
+	title = tevildo.7.t
+	desc = tevildo.7.desc
+	theme = intrigue
+	left_portrait = { character = root animation = scheme }
+	trigger = {
+		is_ai = no
+		has_character_modifier = tevildo_thane_modifier
+		NOT = { has_character_flag = tevildo_7 }
+		any_courtier = { any_secret = { NOT = { is_known_by = root } } }
+	}
+	immediate = { add_character_flag = tevildo_7 }
+	option = {
+		name = tevildo.7.a
+		random_courtier = {
+			limit = { any_secret = { NOT = { is_known_by = root } } }
+			random_secret = {
+				limit = { NOT = { is_known_by = root } }
+				reveal_to = root
+			}
+		}
+	}
+	option = {
+		name = tevildo.7.b
+		add_stress = -10
+	}
+}
+
+# Tevildo keeps a table, and those who serve the same master are sometimes bidden to it.
+tevildo.8 = {
+	type = character_event
+	title = tevildo.8.t
+	desc = tevildo.8.desc
+	theme = feast
+	left_portrait = { character = root animation = worry }
+	trigger = {
+		is_ai = no
+		is_imprisoned = no
+		faith_is_evil = yes
+		NOT = { has_character_flag = tevildo_8 }
+		NOT = { this = character:bel26_melkor }
+		NOT = { this = character:lineofsauron }
+		OR = { top_liege = character:bel26_melkor top_liege = character:lineofsauron }
+		character:lineofsauron ?= { is_alive = yes }
+	}
+	immediate = { add_character_flag = tevildo_8 }
+	option = {
+		name = tevildo.8.a
+		add_stress = 20
+		character:lineofsauron = { add_opinion = { target = root modifier = tevildo_dined_opinion } }
+	}
+	option = {
+		name = tevildo.8.b
+		add_prestige = -50
+	}
+}
+# Sauron keeps a cat. For whoever is playing Sauron, once.
+tevildo.5 = {
+	type = character_event
+	title = tevildo.5.t
+	desc = tevildo.5.desc
+	theme = pet
+	left_portrait = { character = root animation = disbelief }
+	trigger = {
+		is_ai = no
+		this = character:lineofsauron
+		has_character_modifier = tevildo_keeper_modifier
+		NOT = { has_character_flag = tevildo_5 }
+	}
+	immediate = { add_character_flag = tevildo_5 }
+	option = {
+		name = tevildo.5.a
+		add_stress = -20
+	}
+	option = {
+		name = tevildo.5.b
+		add_dread = 10
+		add_stress = 10
+	}
+}
