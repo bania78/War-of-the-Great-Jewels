@@ -13,7 +13,7 @@
  bel115_thingol_learned_alqualonde_desc: "Since learning of the slaughter of the Teleri, Thingol has #N −50#! opinion of the Noldor, and a further #N −50#! opinion of anyone bound by the Oath of Fëanor."
  bel115_alqualonde_opinion: "Kinslaying at Alqualondë"
  bel115_alqualonde.1.t: "The Blood of Alqualondë"
- bel115_alqualonde.1.desc: "It was known that the Noldor had crossed the sea. Now it is known how some took their ships. On the quays of Alqualondë, the Teleri refused to give up their fleet. Fëanor’s people drew their swords against them.\n\nThe news passes from hall to hall in Beleriand. The Sindar hear that among the dead were kin they had lost across the sea. At the doors of their halls, Noldorin travellers hear the same questions: who knew, and for how long?"
+ bel115_alqualonde.1.desc: "#F ‘Or what evil lies on the sons of Fëanor that they are so haughty and fell? Do I not strike near the truth?’\n— Melian to Galadriel#!\n\nIt was known that the Noldor had crossed the sea. Now it is known how some took their ships. On the quays of Alqualondë, the Teleri refused to give up their fleet. Fëanor’s people drew their swords against them.\n\nThe news passes from hall to hall in Beleriand. The Sindar hear that among the dead were kin they had lost across the sea. At the doors of their halls, Noldorin travellers hear the same questions: who knew, and for how long?"
  bel115_alqualonde.1.a: "The silence is broken."
  bel115_alqualonde_hope_tt: "Hope in Beleriand falls by #N 15#!. Cultural acceptance between the Sindar and Noldor falls to #N 0%#!."
  bel116_alqualonde_oath_opinion: "Oath of Fëanor after the Kinslaying at Alqualondë"

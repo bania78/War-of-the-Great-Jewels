@@ -1,15 +1,36 @@
 bel115_grant_alqualonde_secret = {
- if = {
-  limit = {
-   is_alive = yes
-   has_character_flag = belalpha18_noldor_exile
-   NOR = {
-    has_global_variable = bel115_alqualonde_exposed
-    any_secret = { type = secret_bel115_alqualonde }
-   }
-  }
-  add_secret = { type = secret_bel115_alqualonde }
- }
+	# The secret belongs to the guilty. Each who swore the Oath carries a copy (so it survives
+	# any one of them), and nobody else does. The other exiles were there: a player among them is simply
+	# told, and never "discovers" it.
+	if = {
+		limit = {
+			is_alive = yes
+			has_trait = oath_of_feanor
+			NOT = { has_global_variable = bel115_alqualonde_exposed }
+			NOT = { any_secret = { type = secret_bel115_alqualonde } }
+		}
+		add_secret = { type = secret_bel115_alqualonde }
+		if = {
+			limit = { NOT = { is_target_in_global_variable_list = { name = bel115_kinslayers target = this } } }
+			add_to_global_variable_list = { name = bel115_kinslayers target = this }
+		}
+	}
+	if = {
+		limit = {
+			is_ai = no
+			has_character_flag = belalpha18_noldor_exile
+			NOT = { has_global_variable = bel115_alqualonde_exposed }
+		}
+		save_scope_as = bel115_witness
+		every_in_global_list = {
+			variable = bel115_kinslayers
+			limit = { is_alive = yes NOT = { this = scope:bel115_witness } }
+			every_secret = {
+				limit = { secret_type = secret_bel115_alqualonde NOT = { is_known_by = scope:bel115_witness } }
+				reveal_to = scope:bel115_witness
+			}
+		}
+	}
 }
 
 # Current scope: the character about whom Thingol has an opinion.

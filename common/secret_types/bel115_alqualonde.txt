@@ -1,6 +1,7 @@
 secret_bel115_alqualonde = {
  category = bel115_alqualonde
  is_valid = {
+ 	scope:secret_owner = { has_trait = oath_of_feanor }
   NOT = { has_global_variable = bel115_alqualonde_exposed }
   scope:secret_owner = { is_alive = yes }
  }
