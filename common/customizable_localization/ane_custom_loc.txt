@@ -1,0 +1,2324 @@
+﻿# Anessi (generated). The Quenya face of the game's own nicknames.
+ane_name_of_the_forge = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_of_the_forge
+	}
+}
+ane_name_the_blacksmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_blacksmith
+	}
+}
+ane_name_the_forgemaster = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_forgemaster
+	}
+}
+ane_name_the_whitesmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_whitesmith
+	}
+}
+ane_name_the_brightsmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_brightsmith
+	}
+}
+ane_name_the_anchorsmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_anchorsmith
+	}
+}
+ane_name_the_hammerbound = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_hammerbound
+	}
+}
+ane_name_the_forgewed = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_forgewed
+	}
+}
+ane_name_the_bladesmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_maciltan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_bladesmith
+	}
+}
+ane_name_the_armoursmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_turmatan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_armoursmith
+	}
+}
+ane_name_the_lapidary = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_miretan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_lapidary
+	}
+}
+ane_name_the_jeweler = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_miretan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_jeweler
+	}
+}
+ane_name_the_goldsmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_maltatan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_goldsmith
+	}
+}
+ane_name_the_aurifaber = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_maltatan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_aurifaber
+	}
+}
+ane_name_the_silversmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_telpetan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_silversmith
+	}
+}
+ane_name_the_redsmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_urustan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_redsmith
+	}
+}
+ane_name_the_brownsmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_urustan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_brownsmith
+	}
+}
+ane_name_the_greensmith = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_urustan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_greensmith
+	}
+}
+ane_name_the_carpenter = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_samno
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_carpenter
+	}
+}
+ane_name_the_builder = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_samno
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_builder
+	}
+}
+ane_name_the_architect = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_samno
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_architect
+	}
+}
+ane_name_the_castle_builder = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ostotan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_castle_builder
+	}
+}
+ane_name_the_city_builder = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ostotan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_city_builder
+	}
+}
+ane_name_the_fortress_builder = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ostotan
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_fortress_builder
+	}
+}
+ane_name_loremaster = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ingolmo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_loremaster
+	}
+}
+ane_name_archivist = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ingolmo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_archivist
+	}
+}
+ane_name_the_scholar = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_istyar
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_scholar
+	}
+}
+ane_name_the_sage = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nolmo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_sage
+	}
+}
+ane_name_the_enlightened = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nolmo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_enlightened
+	}
+}
+ane_name_the_philosopher = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nolmo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_philosopher
+	}
+}
+ane_name_the_linguist = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lambengolmo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_linguist
+	}
+}
+ane_name_the_chronicler = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_quentaro
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_chronicler
+	}
+}
+ane_name_the_historian = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_quentaro
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_historian
+	}
+}
+ane_name_the_bard = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lindo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_bard
+	}
+}
+ane_name_the_troubadour = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lindo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_troubadour
+	}
+}
+ane_name_the_rhymer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lindo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_rhymer
+	}
+}
+ane_name_the_bold = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_canya
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_bold
+	}
+}
+ane_name_the_brave = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_canya
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_brave
+	}
+}
+ane_name_the_valiant = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_astaldo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_valiant
+	}
+}
+ane_name_the_courageous = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_astaldo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_courageous
+	}
+}
+ane_name_the_fearless = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_astaldo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_fearless
+	}
+}
+ane_name_the_conqueror = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_conqueror
+	}
+}
+ane_name_the_victorious = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_victorious
+	}
+}
+ane_name_the_triumphant = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_triumphant
+	}
+}
+ane_name_the_vanquisher = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_vanquisher
+	}
+}
+ane_name_the_undefeated = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_undefeated
+	}
+}
+ane_name_orc_slayer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_orcodacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_orc_slayer
+	}
+}
+ane_name_orcslayer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_orcodacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_orcslayer
+	}
+}
+ane_name_dwarf_slayer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_naucodacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_dwarf_slayer
+	}
+}
+ane_name_elf_slayer_bad = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_eldadacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_elf_slayer_bad
+	}
+}
+ane_name_elf_slayer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_eldadacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_elf_slayer
+	}
+}
+ane_name_the_dragonslayer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_locedacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_dragonslayer
+	}
+}
+ane_name_serpent_slayer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_locedacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_serpent_slayer
+	}
+}
+ane_name_longsword = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_andamacil
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_longsword
+	}
+}
+ane_name_the_hammer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_namba
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_hammer
+	}
+}
+ane_name_the_maul = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_namba
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_maul
+	}
+}
+ane_name_the_mace = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_namba
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_mace
+	}
+}
+ane_name_greataxe = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_pelecco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_greataxe
+	}
+}
+ane_name_the_ironside = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_angaina
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_ironside
+	}
+}
+ane_name_the_iron_wearer = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_angaina
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_iron_wearer
+	}
+}
+ane_name_the_tactician = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_cano
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_tactician
+	}
+}
+ane_name_the_guardian = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_cundo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_guardian
+	}
+}
+ane_name_the_castellan = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_cundo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_castellan
+	}
+}
+ane_name_the_vigilant = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tirno
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_vigilant
+	}
+}
+ane_name_the_loyal = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_voronda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_loyal
+	}
+}
+ane_name_the_persevering = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_voronwa
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_persevering
+	}
+}
+ane_name_the_resilient = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_voronwa
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_resilient
+	}
+}
+ane_name_the_unrelenting = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_voronwa
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_unrelenting
+	}
+}
+ane_name_the_determined = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tulca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_determined
+	}
+}
+ane_name_the_stalwart = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tulca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_stalwart
+	}
+}
+ane_name_the_unyielding = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tulca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_unyielding
+	}
+}
+ane_name_the_just = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_just
+	}
+}
+ane_name_the_righteous = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_righteous
+	}
+}
+ane_name_the_honorable = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_honorable
+	}
+}
+ane_name_the_justicar = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_justicar
+	}
+}
+ane_name_the_generous = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_generous
+	}
+}
+ane_name_the_gracious = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_gracious
+	}
+}
+ane_name_the_magnanimous = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_magnanimous
+	}
+}
+ane_name_the_equitable = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_equitable
+	}
+}
+ane_name_the_benevolent = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_benevolent
+	}
+}
+ane_name_the_affable = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nilda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_affable
+	}
+}
+ane_name_the_kind = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nilda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_kind
+	}
+}
+ane_name_the_compassionate = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nilda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_compassionate
+	}
+}
+ane_name_the_understanding = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nilda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_understanding
+	}
+}
+ane_name_the_gentle = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_milya
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_gentle
+	}
+}
+ane_name_the_noble = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_arata
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_noble
+	}
+}
+ane_name_the_worthy = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_valda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_worthy
+	}
+}
+ane_name_the_shrewd = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_saila
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_shrewd
+	}
+}
+ane_name_the_able = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_maite
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_able
+	}
+}
+ane_name_the_honest = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_sanda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_honest
+	}
+}
+ane_name_the_merry = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_alassea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_merry
+	}
+}
+ane_name_the_jolly = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_alassea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_jolly
+	}
+}
+ane_name_the_jovial = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_alassea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_jovial
+	}
+}
+ane_name_the_holy = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_aina
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_holy
+	}
+}
+ane_name_the_pious = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_aina
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_pious
+	}
+}
+ane_name_the_blessed = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_almarea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_blessed
+	}
+}
+ane_name_the_lucky = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_herenya
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_lucky
+	}
+}
+ane_name_the_silver_tongue = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_telpelambe
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_silver_tongue
+	}
+}
+ane_name_the_diplomat = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_telpelambe
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_diplomat
+	}
+}
+ane_name_the_eloquent = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_telpelambe
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_eloquent
+	}
+}
+ane_name_the_volcanic = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_uruite
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_volcanic
+	}
+}
+ane_name_the_hotspur = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_uruite
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_hotspur
+	}
+}
+ane_name_the_wrathful = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rusea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_wrathful
+	}
+}
+ane_name_the_ill_tempered = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rusea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_ill_tempered
+	}
+}
+ane_name_the_angry = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rusea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_angry
+	}
+}
+ane_name_the_fury = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rusea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_fury
+	}
+}
+ane_name_the_cruel = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nwalca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_cruel
+	}
+}
+ane_name_the_ruthless = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nwalca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_ruthless
+	}
+}
+ane_name_the_merciless = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nwalca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_merciless
+	}
+}
+ane_name_the_heartless = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_nwalca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_heartless
+	}
+}
+ane_name_the_terrible = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_aica
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_terrible
+	}
+}
+ane_name_the_dreadful = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_aica
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_dreadful
+	}
+}
+ane_name_the_evil = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ulca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_evil
+	}
+}
+ane_name_the_wicked = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ulca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_wicked
+	}
+}
+ane_name_the_depraved = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ulca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_depraved
+	}
+}
+ane_name_the_accursed = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_hunya
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_accursed
+	}
+}
+ane_name_the_unfortunate = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_angayanda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_unfortunate
+	}
+}
+ane_name_the_unlucky = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_angayanda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_unlucky
+	}
+}
+ane_name_the_timid = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_caurea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_timid
+	}
+}
+ane_name_the_craven = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_caurea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_craven
+	}
+}
+ane_name_the_trembling = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_caurea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_trembling
+	}
+}
+ane_name_the_greedy = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_milca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_greedy
+	}
+}
+ane_name_the_miser = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_milca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_miser
+	}
+}
+ane_name_moneybags = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_milca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_moneybags
+	}
+}
+ane_name_the_rash = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_orna
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_rash
+	}
+}
+ane_name_the_reckless = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_orna
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_reckless
+	}
+}
+ane_name_the_sluggard = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lenca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_sluggard
+	}
+}
+ane_name_the_idle = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lenca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_idle
+	}
+}
+ane_name_the_indolent = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lenca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_indolent
+	}
+}
+ane_name_the_slow = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lenca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_slow
+	}
+}
+ane_name_do_nothing = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_lenca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_do_nothing
+	}
+}
+ane_name_the_insane = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_auco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_insane
+	}
+}
+ane_name_the_mad = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_auco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_mad
+	}
+}
+ane_name_the_glorious = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_alcarin
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_glorious
+	}
+}
+ane_name_the_magnificent = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_alcarin
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_magnificent
+	}
+}
+ane_name_the_splendorous = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_alcarin
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_splendorous
+	}
+}
+ane_name_the_great = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_alta
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_great
+	}
+}
+ane_name_the_fair = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_vanima
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_fair
+	}
+}
+ane_name_the_beautiful = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_vanima
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_beautiful
+	}
+}
+ane_name_the_handsome = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_vanima
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_handsome
+	}
+}
+ane_name_the_tall = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_halla
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_tall
+	}
+}
+ane_name_the_giant = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_halla
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_giant
+	}
+}
+ane_name_longshanks = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_halla
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_longshanks
+	}
+}
+ane_name_the_strong = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_polda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_strong
+	}
+}
+ane_name_strongarm = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_polda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_strongarm
+	}
+}
+ane_name_the_silent = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_quilda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_silent
+	}
+}
+ane_name_the_shy = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_quilda
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_shy
+	}
+}
+ane_name_the_hermit = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_eressea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_hermit
+	}
+}
+ane_name_the_recluse = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_eressea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_recluse
+	}
+}
+ane_name_the_pilgrim = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ranen
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_pilgrim
+	}
+}
+ane_name_the_stranger = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ettelea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_stranger
+	}
+}
+ane_name_the_strange = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ettelea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_strange
+	}
+}
+ane_name_the_foreigner = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ettelea
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_foreigner
+	}
+}
+ane_name_the_old = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_linyenwa
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_old
+	}
+}
+ane_name_the_elder = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_linyenwa
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_elder
+	}
+}
+ane_name_the_venerable = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_linyenwa
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_venerable
+	}
+}
+ane_name_the_undying = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ilfirin
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_undying
+	}
+}
+ane_name_the_mariner = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ciryamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_mariner
+	}
+}
+ane_name_the_sailor = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ciryamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_sailor
+	}
+}
+ane_name_the_navigator = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ciryamo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_navigator
+	}
+}
+ane_name_the_hunter = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faron
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_hunter
+	}
+}
+ane_name_the_venator = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_faron
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_venator
+	}
+}
+ane_name_the_fox = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rusco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_fox
+	}
+}
+ane_name_the_sly = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rusco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_sly
+	}
+}
+ane_name_the_trickster = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rusco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_trickster
+	}
+}
+ane_name_the_wolf = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_narmo
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_wolf
+	}
+}
+ane_name_the_bear = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_morco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_bear
+	}
+}
+ane_name_the_lion = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_ra
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_lion
+	}
+}
+ane_name_the_hawk = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_fion
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_hawk
+	}
+}
+ane_name_the_horse = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rocco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_horse
+	}
+}
+ane_name_the_stallion = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_rocco
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_stallion
+	}
+}
+ane_name_the_spider = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_liante
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_spider
+	}
+}
+ane_name_the_fat = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tiuca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_fat
+	}
+}
+ane_name_the_corpulent = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tiuca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_corpulent
+	}
+}
+ane_name_the_plump = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tiuca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_plump
+	}
+}
+ane_name_the_rotund = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tiuca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_rotund
+	}
+}
+ane_name_the_stout = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_tiuca
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_stout
+	}
+}
+ane_name_the_hideous = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_uvanima
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_hideous
+	}
+}
+ane_name_the_repulsive = {
+	type = character
+	text = {
+		trigger = { ane_uses_anessi = yes ane_has_lore_name = no }
+		localization_key = nick_ane_uvanima
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_common_the_repulsive
+	}
+}
+ane_offered_name = {
+	type = character
+	text = {
+		trigger = { var:ane_offer ?= flag:tamo }
+		localization_key = ane_offer_tamo
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:maciltan }
+		localization_key = ane_offer_maciltan
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:turmatan }
+		localization_key = ane_offer_turmatan
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:miretan }
+		localization_key = ane_offer_miretan
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:maltatan }
+		localization_key = ane_offer_maltatan
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:telpetan }
+		localization_key = ane_offer_telpetan
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:samno }
+		localization_key = ane_offer_samno
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:ostotan }
+		localization_key = ane_offer_ostotan
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:ingolmo }
+		localization_key = ane_offer_ingolmo
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:nolmo }
+		localization_key = ane_offer_nolmo
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:lambengolmo }
+		localization_key = ane_offer_lambengolmo
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:lindo }
+		localization_key = ane_offer_lindo
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:canya }
+		localization_key = ane_offer_canya
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:astaldo }
+		localization_key = ane_offer_astaldo
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:nacil }
+		localization_key = ane_offer_nacil
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:orcodacil }
+		localization_key = ane_offer_orcodacil
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:eldadacil }
+		localization_key = ane_offer_eldadacil
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:andamacil }
+		localization_key = ane_offer_andamacil
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:angaina }
+		localization_key = ane_offer_angaina
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:cano }
+		localization_key = ane_offer_cano
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:cundo }
+		localization_key = ane_offer_cundo
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:tirno }
+		localization_key = ane_offer_tirno
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:voronda }
+		localization_key = ane_offer_voronda
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:voronwa }
+		localization_key = ane_offer_voronwa
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:tulca }
+		localization_key = ane_offer_tulca
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:faila }
+		localization_key = ane_offer_faila
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:nilda }
+		localization_key = ane_offer_nilda
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:arata }
+		localization_key = ane_offer_arata
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:maite }
+		localization_key = ane_offer_maite
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:alassea }
+		localization_key = ane_offer_alassea
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:herenya }
+		localization_key = ane_offer_herenya
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:telpelambe }
+		localization_key = ane_offer_telpelambe
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:uruite }
+		localization_key = ane_offer_uruite
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:rusea }
+		localization_key = ane_offer_rusea
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:nwalca }
+		localization_key = ane_offer_nwalca
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:aica }
+		localization_key = ane_offer_aica
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:ulca }
+		localization_key = ane_offer_ulca
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:hunya }
+		localization_key = ane_offer_hunya
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:angayanda }
+		localization_key = ane_offer_angayanda
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:caurea }
+		localization_key = ane_offer_caurea
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:milca }
+		localization_key = ane_offer_milca
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:orna }
+		localization_key = ane_offer_orna
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:lenca }
+		localization_key = ane_offer_lenca
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:auco }
+		localization_key = ane_offer_auco
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:alcarin }
+		localization_key = ane_offer_alcarin
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:vanima }
+		localization_key = ane_offer_vanima
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:halla }
+		localization_key = ane_offer_halla
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:polda }
+		localization_key = ane_offer_polda
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:quilda }
+		localization_key = ane_offer_quilda
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:eressea }
+		localization_key = ane_offer_eressea
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:ranen }
+		localization_key = ane_offer_ranen
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:ciryamo }
+		localization_key = ane_offer_ciryamo
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:faron }
+		localization_key = ane_offer_faron
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:rusco }
+		localization_key = ane_offer_rusco
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:fion }
+		localization_key = ane_offer_fion
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:tiuca }
+		localization_key = ane_offer_tiuca
+	}
+	text = {
+		trigger = { var:ane_offer ?= flag:uvanima }
+		localization_key = ane_offer_uvanima
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_no_name
+	}
+}
+ane_amilesse_name = {
+	type = character
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_arakano }
+		localization_key = ane_amil_own_arakano
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_lalwende }
+		localization_key = ane_amil_own_lalwende
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_maitimo }
+		localization_key = ane_amil_own_maitimo
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_makalaure }
+		localization_key = ane_amil_own_makalaure
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_tyelkormo }
+		localization_key = ane_amil_own_tyelkormo
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_carnistir }
+		localization_key = ane_amil_own_carnistir
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_atarinke }
+		localization_key = ane_amil_own_atarinke
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_aikanaro }
+		localization_key = ane_amil_own_aikanaro
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:own_nerwen }
+		localization_key = ane_amil_own_nerwen
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_elentir }
+		localization_key = ane_amil_am_elentir
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_anardil }
+		localization_key = ane_amil_am_anardil
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_calion }
+		localization_key = ane_amil_am_calion
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_ancalime }
+		localization_key = ane_amil_am_ancalime
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_isilme }
+		localization_key = ane_amil_am_isilme
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_earendur }
+		localization_key = ane_amil_am_earendur
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_ciryon }
+		localization_key = ane_amil_am_ciryon
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_falastur }
+		localization_key = ane_amil_am_falastur
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_uineniel }
+		localization_key = ane_amil_am_uineniel
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_ailinel }
+		localization_key = ane_amil_am_ailinel
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_valandil }
+		localization_key = ane_amil_am_valandil
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_amandil }
+		localization_key = ane_amil_am_amandil
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_aulendil }
+		localization_key = ane_amil_am_aulendil
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_almiel }
+		localization_key = ane_amil_am_almiel
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_yavien }
+		localization_key = ane_amil_am_yavien
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_umbarto }
+		localization_key = ane_amil_am_umbarto
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_ohtar }
+		localization_key = ane_amil_am_ohtar
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_narmacil }
+		localization_key = ane_amil_am_narmacil
+	}
+	text = {
+		trigger = { var:ane_amilesse ?= flag:am_firiel }
+		localization_key = ane_amil_am_firiel
+	}
+	text = {
+		fallback = yes
+		localization_key = ane_no_name
+	}
+}

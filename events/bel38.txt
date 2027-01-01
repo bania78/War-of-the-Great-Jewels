@@ -7,7 +7,15 @@ bel38.1 = {
 bel38.2 = {
  type = character_event theme = elven title = bel38.2.t desc = bel38.2.desc
  left_portrait = character:bel_vala_mandos right_portrait = character:lineoffinwe3
+ option = { name = bel38.2.oath trigger = { this = character:lineoffinwe3 }
+  add_prestige = medium_prestige_gain
+  add_stress = minor_stress_loss
+  character:lineoffinwe8 ?= { add_opinion = { target = root modifier = bel38_defied_doom_opinion } }
+  character:lineoffinwe5 ?= { add_opinion = { target = root modifier = bel38_defied_doom_opinion } }
+  show_as_tooltip = { add_character_modifier = { modifier = bel38_doom } add_character_modifier = { modifier = valar_ban_modifier } add_secret = { type = secret_bel115_alqualonde } }
+ }
  option = { name = bel38.2.a
+  if = { limit = { this = character:lineoffinwe3 } add_stress = minor_stress_gain add_piety = minor_piety_gain }
   show_as_tooltip = { add_character_modifier = { modifier = bel38_doom } add_character_modifier = { modifier = valar_ban_modifier } add_secret = { type = secret_bel115_alqualonde } }
  }
 }

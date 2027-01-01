@@ -1,0 +1,30 @@
+﻿# Anessi (generated).
+ane_name_decision = {
+	picture = { reference = gfx/interface/illustrations/decisions/decision_council_of_elrond_02.dds }
+	desc = ane_name_decision_desc
+	selection_tooltip = ane_name_decision_tooltip
+	confirm_text = ane_name_decision_confirm
+	cooldown = { years = 20 }
+	is_shown = { is_ai = no is_adult = yes ane_uses_anessi = yes }
+	is_valid = {
+		custom_tooltip = {
+			text = ane_name_decision_earned
+			OR = { ane_good_earned = yes ane_bad_earned = yes }
+		}
+	}
+	is_valid_showing_failures_only = { is_imprisoned = no }
+	cost = { prestige = 150 }
+	effect = {
+		custom_tooltip = ane_name_decision_effect
+		hidden_effect = {
+			ane_draw_name = yes
+			if = {
+				limit = { ane_offer_is_bad = yes }
+				trigger_event = ane.0020
+			}
+			else = { trigger_event = ane.0010 }
+		}
+	}
+	ai_check_interval = 0
+	ai_will_do = { base = 0 }
+}

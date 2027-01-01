@@ -1,0 +1,163 @@
+﻿# The Matter of Song (generated). Everything is written on the house.
+
+# In house scope.
+lay_count = {
+	if = {
+		limit = { has_variable = $VAR$ }
+		change_variable = { name = $VAR$ add = 1 }
+	}
+	else = { set_variable = { name = $VAR$ value = 1 } }
+}
+
+# In house scope: tell its players the lay has grown.
+lay_new_stave = {
+	every_house_member = {
+		limit = { is_ai = no is_alive = yes }
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = lay_new_stave_title
+			left_icon = this
+			custom_tooltip = lay_new_stave_desc
+		}
+	}
+}
+
+lay_record_war = {
+	$WINNER$ = {
+		if = {
+			limit = { lay_house_is_sung = yes }
+			$LOSER$ = { save_scope_as = lay_new_foe }
+			house = {
+				save_scope_as = lay_house
+				lay_count = { VAR = lay_wars_won }
+				if = {
+					limit = { var:lay_wars_won = 3 }
+					lay_new_stave = yes
+				}
+				if = { limit = { NOR = { has_variable = lay_quiet has_variable = lay_quiet_victory } } set_variable = { name = lay_quiet value = yes years = 5 } set_variable = { name = lay_quiet_victory value = yes years = 25 } random_house_member = { limit = { is_ai = no is_alive = yes } trigger_event = { id = lay.0102 days = 1 } } }
+			}
+		}
+	}
+	$LOSER$ = {
+		if = {
+			limit = { lay_house_is_sung = yes }
+			$WINNER$ = { save_scope_as = lay_new_bane }
+			house = {
+				save_scope_as = lay_house
+				if = { limit = { NOR = { has_variable = lay_quiet has_variable = lay_quiet_defeat } } set_variable = { name = lay_quiet value = yes years = 5 } set_variable = { name = lay_quiet_defeat value = yes years = 25 } random_house_member = { limit = { is_ai = no is_alive = yes } trigger_event = { id = lay.0103 days = 1 } } }
+			}
+		}
+	}
+}
+
+# Root: the one dying. scope:killer if known.
+lay_record_death = {
+	if = {
+		limit = { lay_house_is_sung = yes }
+		save_scope_as = lay_new_fallen_one
+		house = {
+			save_scope_as = lay_house
+			lay_count = { VAR = lay_fallen }
+			if = {
+				limit = { var:lay_fallen = 3 }
+				lay_new_stave = yes
+			}
+			if = {	# a player's own character: the heir is asked, once the succession has settled
+				limit = { root = { is_ai = no exists = player_heir } }
+				if = { limit = { NOR = { has_variable = lay_quiet has_variable = lay_quiet_fallen } } set_variable = { name = lay_quiet value = yes years = 5 } set_variable = { name = lay_quiet_fallen value = yes years = 25 } root.player_heir = { trigger_event = { id = lay.0107 days = 3 } } }
+			}
+			else = {
+				if = { limit = { NOR = { has_variable = lay_quiet has_variable = lay_quiet_fallen } } set_variable = { name = lay_quiet value = yes years = 5 } set_variable = { name = lay_quiet_fallen value = yes years = 25 } random_house_member = { limit = { is_ai = no is_alive = yes } trigger_event = { id = lay.0107 days = 1 } } }
+			}
+		}
+	}
+	scope:killer ?= {
+		if = {
+			limit = { NOT = { this = root } lay_house_is_sung = yes }
+			save_scope_as = lay_new_hero
+			root = { save_scope_as = lay_new_victim }
+			house = {
+				save_scope_as = lay_house
+				if = {	# a greater foe than any the house has yet brought down
+					limit = {
+						OR = {
+							NOT = { has_variable = lay_victim_tier }
+							root.highest_held_title_tier > var:lay_victim_tier
+						}
+					}
+					set_variable = { name = lay_victim_tier value = root.highest_held_title_tier }
+					if = { limit = { NOR = { has_variable = lay_quiet } } set_variable = { name = lay_quiet value = yes years = 5 } set_variable = { name = lay_quiet_slain value = yes years = 25 } random_house_member = { limit = { is_ai = no is_alive = yes } trigger_event = { id = lay.0104 days = 1 } } }
+				}
+				if = {
+					limit = { root = { is_elf = yes } scope:killer = { is_elf = yes } }
+					lay_count = { VAR = lay_kin_slain }
+					if = {
+						limit = { OR = { NOT = { has_variable = lay_tone_kinslaying } var:lay_tone_kinslaying = flag:none } }
+						if = { limit = { NOR = { has_variable = lay_quiet has_variable = lay_quiet_kinslaying } } set_variable = { name = lay_quiet value = yes years = 5 } set_variable = { name = lay_quiet_kinslaying value = yes years = 25 } random_house_member = { limit = { is_ai = no is_alive = yes } trigger_event = { id = lay.0105 days = 1 } } }
+					}
+				}
+			}
+		}
+	}
+}
+
+lay_record_wedding = {
+	if = {
+		limit = { lay_house_is_sung = yes house = { NOT = { has_variable = lay_wed_a } } }
+		house = {
+			set_variable = { name = lay_wed_a value = $ONE$ }
+			set_variable = { name = lay_wed_b value = $OTHER$ }
+			lay_new_stave = yes
+		}
+	}
+}
+
+# What the house has recorded, as scopes for the telling. Root: the hearer.
+lay_gather = {
+	house ?= {
+		if = {
+			limit = { has_variable = lay_wed_a }
+			var:lay_wed_a = { save_scope_as = lay_wed_a }
+		}
+		if = {
+			limit = { has_variable = lay_wed_b }
+			var:lay_wed_b = { save_scope_as = lay_wed_b }
+		}
+		if = {
+			limit = { has_variable = lay_crowned }
+			var:lay_crowned = { save_scope_as = lay_crowned }
+		}
+		if = {
+			limit = { has_variable = lay_crown }
+			var:lay_crown = { save_scope_as = lay_crown }
+		}
+		if = {
+			limit = { has_variable = lay_foe }
+			var:lay_foe = { save_scope_as = lay_foe }
+		}
+		if = {
+			limit = { has_variable = lay_bane }
+			var:lay_bane = { save_scope_as = lay_bane }
+		}
+		if = {
+			limit = { has_variable = lay_hero }
+			var:lay_hero = { save_scope_as = lay_hero }
+		}
+		if = {
+			limit = { has_variable = lay_victim }
+			var:lay_victim = { save_scope_as = lay_victim }
+		}
+		if = {
+			limit = { has_variable = lay_captive }
+			var:lay_captive = { save_scope_as = lay_captive }
+		}
+		if = {
+			limit = { has_variable = lay_fallen_one }
+			var:lay_fallen_one = { save_scope_as = lay_fallen_one }
+		}
+		random_house_member = {
+			limit = { is_alive = yes has_trait = lifestyle_poet NOT = { this = root } }
+			save_scope_as = lay_singer
+		}
+	}
+}

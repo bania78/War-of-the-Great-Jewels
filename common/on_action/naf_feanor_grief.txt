@@ -1,0 +1,21 @@
+# Between Formenos and the Oath, Feanor's mental break is naf_feanor_grief.1. The ordinary finder
+# (stress_threshold.0001) runs three days after a stress level is reached and does nothing while the
+# level's cooldown flag is set, so the flags are held for five days here; no file of the base mod is touched.
+on_stress_level_1 = { on_actions = { naf_feanor_grief_break } }
+on_stress_level_2 = { on_actions = { naf_feanor_grief_break } }
+on_stress_level_3 = { on_actions = { naf_feanor_grief_break } }
+naf_feanor_grief_break = {
+	trigger = {
+		naf_feanor_before_oath = yes
+		is_imprisoned = no
+		NOT = { has_character_flag = naf_feanor_grief_recent }
+		# once he has chosen to keep it whole, nothing is softened: the next break is the ordinary one
+		NOT = { has_character_flag = naf_feanor_grief_kept_whole }
+	}
+	effect = {
+		if = { limit = { NOT = { has_character_flag = stress_threshold_event_1_cooldown } } add_character_flag = { flag = stress_threshold_event_1_cooldown days = 5 } add_character_flag = { flag = naf_feanor_grief_held_1 days = 5 } }
+		if = { limit = { NOT = { has_character_flag = stress_threshold_event_2_cooldown } } add_character_flag = { flag = stress_threshold_event_2_cooldown days = 5 } add_character_flag = { flag = naf_feanor_grief_held_2 days = 5 } }
+		if = { limit = { NOT = { has_character_flag = stress_threshold_event_3_cooldown } } add_character_flag = { flag = stress_threshold_event_3_cooldown days = 5 } add_character_flag = { flag = naf_feanor_grief_held_3 days = 5 } }
+	}
+	events = { delay = { days = 3 } naf_feanor_grief.1 }
+}

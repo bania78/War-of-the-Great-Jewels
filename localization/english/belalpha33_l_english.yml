@@ -36,7 +36,7 @@
  belalpha33.42.a:0 "Open our tents to them."
  belalpha33.43.t:0 "The Crown I Lay Down"
  belalpha33.43.desc:0 "The pain remains where my hand once was, but the air is no longer that of Angband. [GetScriptedCharacterByHistoryID('lineoffingolfin1').GetUIName] has brought me back among my people.\n\nI ask to see [GetScriptedCharacterByHistoryID('lineoffinwe5').GetUIName]. His crossing and his son’s courage have shown me what neither Tirion’s quarrels nor the fires of Losgar could teach. I cannot heal our division by clinging to my father’s crown.\n\nI lay it before him. The eldest of our house shall lead the Noldor; my brothers and I will hold the marches beneath his banners."
- belalpha33.43.a:0 "The High Kingship is yours, Fingolfin."
+ belalpha33.43.a:0 "“…still the choice would come rightly to thee, the eldest here of the house of Finwë, and not the least wise.”"
  belalpha33.10.b:0 "I shall offer no apology."
  belalpha33.20.b:0 "Our roads shall remain apart."
  belalpha33.22.b:0 "We shall march to Dorthonion."

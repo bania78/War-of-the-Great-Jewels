@@ -1,0 +1,10 @@
+﻿l_english:
+ hom_herald.1.t: "The Herald of Manwë"
+ hom_herald.1.desc: "The trumpets have sounded and the host is drawn up to march, and now, at the last, Eönwë, the herald of Manwë, stands in the road. “Go not forth! For the hour is evil, and your road leads to sorrows that ye do not foresee.” No aid will the Valar lend us, he says, and no hindrance; and for me, exile.\n\nHe is waiting for my answer. So are the Noldor, and what I say here will be told in every haven of the coast before we reach it."
+ hom_herald.1.a: "“Yea, in the end they shall follow me. Farewell!”"
+ hom_herald.1.a.tt: "#F “In that hour the voice of Fëanor grew so great and so potent that even the herald of the Valar bowed before him as one full-answered, and departed; and the Noldor were over-ruled.”\n— The Annals of Aman#!"
+ hom_herald.1.b: "Swallow it. Give Eönwë a courteous answer, and march."
+ hom_herald.1.olwe_worse: "Olwë will hear that you defied the Elder King to his herald's face."
+ hom_herald.1.olwe_better: "Olwë will hear that you parted from the Valar without open defiance."
+ hom_herald_over_ruled_modifier: "The Noldor Over-ruled"
+ hom_herald_over_ruled_modifier_desc: "The host heard him answer the herald of the Valar, and no one turned back."

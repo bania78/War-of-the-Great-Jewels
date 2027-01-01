@@ -1,0 +1,95 @@
+namespace = naf_feanor_grief
+
+# Between the theft of the Silmarils and the Oath, Feanor's mental break is this one event: wrath, solitude
+# or blame, or (his choice) whatever the ordinary events would have given him.
+naf_feanor_grief.1 = {
+	type = character_event
+	title = naf_feanor_grief.1.t
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { has_global_variable = bel_formenos_finwe_slain } desc = naf_feanor_grief.1.desc }
+			desc = naf_feanor_grief.1.desc_jewels
+		}
+	}
+	theme = mental_break
+	left_portrait = { character = root animation = rage }
+	# his eldest, who is watching how he bears it
+	right_portrait = { character = character:lineoffeanor1 trigger = { character:lineoffeanor1 = { is_alive = yes } } animation = worry }
+	trigger = {
+		naf_feanor_before_oath = yes
+		is_imprisoned = no
+		NOT = { has_character_flag = naf_feanor_grief_recent }
+	}
+	immediate = { add_character_flag = { flag = naf_feanor_grief_recent days = 30 } }
+	option = {	# wrath
+		name = naf_feanor_grief.1.a
+		if = { limit = { NOT = { has_trait = irritable } } add_trait = irritable }
+		add_stress = minor_stress_loss
+		ai_chance = { base = 15 }
+	}
+	option = {	# solitude
+		name = naf_feanor_grief.1.b
+		if = { limit = { NOT = { has_trait = reclusive } } add_trait = reclusive }
+		add_stress = minor_stress_loss
+		ai_chance = { base = 10 }
+	}
+	option = {	# blame
+		name = naf_feanor_grief.1.c
+		# the easy way out, and the one the tale takes: it lifts the most, and it costs him his standing with the Powers
+		custom_tooltip = naf_feanor_grief.1.c.tt
+		add_piety_level = -3
+		add_piety = monumental_piety_loss
+		add_stress = major_stress_loss
+		ai_chance = { base = 70 }
+	}
+	option = {	# whatever comes: the held cooldowns are released and the ordinary finder picks for him
+		name = naf_feanor_grief.1.e
+		custom_tooltip = naf_feanor_grief.1.e.tt
+		if = { limit = { has_character_flag = naf_feanor_grief_held_1 } remove_character_flag = stress_threshold_event_1_cooldown remove_character_flag = naf_feanor_grief_held_1 }
+		if = { limit = { has_character_flag = naf_feanor_grief_held_2 } remove_character_flag = stress_threshold_event_2_cooldown remove_character_flag = naf_feanor_grief_held_2 }
+		if = { limit = { has_character_flag = naf_feanor_grief_held_3 } remove_character_flag = stress_threshold_event_3_cooldown remove_character_flag = naf_feanor_grief_held_3 }
+		trigger_event = { id = stress_threshold.0001 days = 1 }
+		ai_chance = { base = 0 }
+	}
+	option = {	# endure
+		name = naf_feanor_grief.1.d
+		# the hard way: nothing is let out, and it is all still there when he meets the enemy
+		custom_tooltip = naf_feanor_grief.1.d.tt
+		add_stress = major_stress_gain
+		add_character_flag = naf_feanor_grief_kept_whole
+		every_child = {
+			limit = { is_alive = yes is_adult = yes }
+			add_opinion = { target = root modifier = naf_feanor_grief_bore_it_opinion }
+		}
+		trigger_event = { id = naf_feanor_grief.2 days = 5 }
+		ai_chance = { base = 5 }
+	}
+}
+
+# He kept it whole. It stays with him until he has sworn what he means to do about it, and then it goes.
+naf_feanor_grief.2 = {
+	type = character_event
+	hidden = yes
+	trigger = { is_alive = yes has_character_flag = naf_feanor_grief_kept_whole }
+	immediate = {
+		if = {
+			limit = { has_global_variable = bel34_sworn }
+			remove_character_flag = naf_feanor_grief_kept_whole
+			add_stress = massive_stress_loss
+			send_interface_toast = {
+				title = naf_feanor_grief.2.t
+				left_icon = root
+				custom_tooltip = naf_feanor_grief.2.desc
+			}
+		}
+		else_if = {	# waits up to three years, then lets go of waiting
+			limit = { OR = { has_character_flag = naf_feanor_grief_waiting NOT = { has_character_flag = naf_feanor_grief_began_waiting } } }
+			if = {
+				limit = { NOT = { has_character_flag = naf_feanor_grief_began_waiting } }
+				add_character_flag = { flag = naf_feanor_grief_waiting years = 3 }
+				add_character_flag = naf_feanor_grief_began_waiting
+			}
+			trigger_event = { id = naf_feanor_grief.2 days = 5 }
+		}
+	}
+}

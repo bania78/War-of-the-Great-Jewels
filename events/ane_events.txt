@@ -1,0 +1,332 @@
+﻿namespace = ane
+
+# A name is given.
+ane.0010 = {
+	type = character_event
+	title = ane.0010.t
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:ane_namer } desc = ane.0010.desc_namer }
+			desc = ane.0010.desc
+		}
+	}
+	theme = elven
+	left_portrait = { character = root animation = personality_rational }
+	right_portrait = { character = scope:ane_namer trigger = { exists = scope:ane_namer } animation = personality_content }
+	option = {
+		name = ane.0010.a
+		ane_take_offer = yes
+		scope:ane_namer ?= { add_opinion = { target = root modifier = ane_bore_my_name_opinion } }
+	}
+	option = {
+		name = ane.0010.b
+		scope:ane_namer ?= { add_opinion = { target = root modifier = ane_refused_my_name_opinion } }
+	}
+	option = {
+		name = ane.amilesse
+		trigger = { ane_can_take_amilesse = yes }
+		ane_take_amilesse = yes
+	}
+	option = {
+		name = ane.house
+		trigger = { ane_of_a_named_house = yes }
+		trigger_event = ane.0030
+	}
+}
+
+# The name enemies use.
+ane.0020 = {
+	type = character_event
+	title = ane.0020.t
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:ane_namer } desc = ane.0020.desc_namer }
+			desc = ane.0020.desc
+		}
+	}
+	theme = elven
+	left_portrait = { character = root animation = personality_rational }
+	right_portrait = { character = scope:ane_namer trigger = { exists = scope:ane_namer } animation = personality_cynical }
+	option = {
+		name = ane.0020.a
+		ane_take_offer = yes
+		add_dread = 15
+	}
+	option = {
+		name = ane.0020.b
+		add_prestige = -100
+		add_tyranny = 5
+		scope:ane_namer ?= { add_opinion = { target = root modifier = ane_silenced_me_opinion } }
+	}
+	option = {
+		name = ane.0020.c
+		random = {
+			chance = 50
+			ane_take_offer = yes
+		}
+	}
+}
+
+# The names of a house Tolkien named.
+ane.0030 = {
+	type = character_event
+	title = ane.0030.t
+	desc = ane.0030.desc
+	theme = elven
+	left_portrait = { character = root animation = personality_rational }
+	option = {
+		name = nick_ane_own_curufinwe_opt
+		trigger = { this = character:lineoffinwe3 NOT = { has_nickname = nick_ane_own_curufinwe } }
+		give_nickname = nick_ane_own_curufinwe
+	}
+	option = {
+		name = nick_ane_own_nolofinwe_opt
+		trigger = { this = character:lineoffinwe5 NOT = { has_nickname = nick_ane_own_nolofinwe } }
+		give_nickname = nick_ane_own_nolofinwe
+	}
+	option = {
+		name = nick_ane_own_arakano_opt
+		trigger = { this = character:lineoffinwe5 NOT = { has_nickname = nick_ane_own_arakano } }
+		give_nickname = nick_ane_own_arakano
+	}
+	option = {
+		name = nick_ane_own_arafinwe_opt
+		trigger = { this = character:lineoffinwe8 NOT = { has_nickname = nick_ane_own_arafinwe } }
+		give_nickname = nick_ane_own_arafinwe
+	}
+	option = {
+		name = nick_ingoldo
+		trigger = { this = character:lineoffinwe8 NOT = { has_nickname = nick_ingoldo } }
+		give_nickname = nick_ingoldo
+	}
+	option = {
+		name = nick_ane_own_lalwende_opt
+		trigger = { this = character:lineoffinwe7 NOT = { has_nickname = nick_ane_own_lalwende } }
+		give_nickname = nick_ane_own_lalwende
+	}
+	option = {
+		name = nick_ane_own_russandol_opt
+		trigger = { this = character:lineoffeanor1 NOT = { has_nickname = nick_ane_own_russandol } }
+		give_nickname = nick_ane_own_russandol
+	}
+	option = {
+		name = nick_ane_own_maitimo_opt
+		trigger = { this = character:lineoffeanor1 NOT = { has_nickname = nick_ane_own_maitimo } }
+		give_nickname = nick_ane_own_maitimo
+	}
+	option = {
+		name = nick_ane_own_nelyafinwe_opt
+		trigger = { this = character:lineoffeanor1 NOT = { has_nickname = nick_ane_own_nelyafinwe } }
+		give_nickname = nick_ane_own_nelyafinwe
+	}
+	option = {
+		name = nick_the_tall
+		trigger = { this = character:lineoffeanor1 NOT = { has_nickname = nick_the_tall } }
+		give_nickname = nick_the_tall
+	}
+	option = {
+		name = nick_ane_own_makalaure_opt
+		trigger = { this = character:lineoffeanor2 NOT = { has_nickname = nick_ane_own_makalaure } }
+		give_nickname = nick_ane_own_makalaure
+	}
+	option = {
+		name = nick_ane_own_kanafinwe_opt
+		trigger = { this = character:lineoffeanor2 NOT = { has_nickname = nick_ane_own_kanafinwe } }
+		give_nickname = nick_ane_own_kanafinwe
+	}
+	option = {
+		name = nick_the_minstrel
+		trigger = { this = character:lineoffeanor2 NOT = { has_nickname = nick_the_minstrel } }
+		give_nickname = nick_the_minstrel
+	}
+	option = {
+		name = nick_ane_own_tyelkormo_opt
+		trigger = { this = character:lineoffeanor3 NOT = { has_nickname = nick_ane_own_tyelkormo } }
+		give_nickname = nick_ane_own_tyelkormo
+	}
+	option = {
+		name = nick_ane_own_turkafinwe_opt
+		trigger = { this = character:lineoffeanor3 NOT = { has_nickname = nick_ane_own_turkafinwe } }
+		give_nickname = nick_ane_own_turkafinwe
+	}
+	option = {
+		name = nick_the_fair
+		trigger = { this = character:lineoffeanor3 NOT = { has_nickname = nick_the_fair } }
+		give_nickname = nick_the_fair
+	}
+	option = {
+		name = nick_ane_own_carnistir_opt
+		trigger = { this = character:lineoffeanor4 NOT = { has_nickname = nick_ane_own_carnistir } }
+		give_nickname = nick_ane_own_carnistir
+	}
+	option = {
+		name = nick_ane_own_morifinwe_opt
+		trigger = { this = character:lineoffeanor4 NOT = { has_nickname = nick_ane_own_morifinwe } }
+		give_nickname = nick_ane_own_morifinwe
+	}
+	option = {
+		name = nick_the_dark_elven
+		trigger = { this = character:lineoffeanor4 NOT = { has_nickname = nick_the_dark_elven } }
+		give_nickname = nick_the_dark_elven
+	}
+	option = {
+		name = nick_ane_own_atarinke_opt
+		trigger = { this = character:lineoffeanor6 NOT = { has_nickname = nick_ane_own_atarinke } }
+		give_nickname = nick_ane_own_atarinke
+	}
+	option = {
+		name = nick_ane_own_curufinwe_opt
+		trigger = { this = character:lineoffeanor6 NOT = { has_nickname = nick_ane_own_curufinwe } }
+		give_nickname = nick_ane_own_curufinwe
+	}
+	option = {
+		name = nick_the_crafty_elven
+		trigger = { this = character:lineoffeanor6 NOT = { has_nickname = nick_the_crafty_elven } }
+		give_nickname = nick_the_crafty_elven
+	}
+	option = {
+		name = nick_ane_own_pityafinwe_opt
+		trigger = { this = character:lineoffeanor8 NOT = { has_nickname = nick_ane_own_pityafinwe } }
+		give_nickname = nick_ane_own_pityafinwe
+	}
+	option = {
+		name = nick_ambarussa
+		trigger = { this = character:lineoffeanor8 NOT = { has_nickname = nick_ambarussa } }
+		give_nickname = nick_ambarussa
+	}
+	option = {
+		name = nick_ane_own_telufinwe_opt
+		trigger = { this = character:lineoffeanor9 NOT = { has_nickname = nick_ane_own_telufinwe } }
+		give_nickname = nick_ane_own_telufinwe
+	}
+	option = {
+		name = nick_ambarussa
+		trigger = { this = character:lineoffeanor9 NOT = { has_nickname = nick_ambarussa } }
+		give_nickname = nick_ambarussa
+	}
+	option = {
+		name = nick_ane_own_telperinquar_opt
+		trigger = { this = character:lineoffeanor10 NOT = { has_nickname = nick_ane_own_telperinquar } }
+		give_nickname = nick_ane_own_telperinquar
+	}
+	option = {
+		name = nick_ane_own_findekano_opt
+		trigger = { this = character:lineoffingolfin1 NOT = { has_nickname = nick_ane_own_findekano } }
+		give_nickname = nick_ane_own_findekano
+	}
+	option = {
+		name = nick_the_valiant
+		trigger = { this = character:lineoffingolfin1 NOT = { has_nickname = nick_the_valiant } }
+		give_nickname = nick_the_valiant
+	}
+	option = {
+		name = nick_ane_own_turukano_opt
+		trigger = { this = character:lineoffingolfin2 NOT = { has_nickname = nick_ane_own_turukano } }
+		give_nickname = nick_ane_own_turukano
+	}
+	option = {
+		name = nick_the_wise_elven
+		trigger = { this = character:lineoffingolfin2 NOT = { has_nickname = nick_the_wise_elven } }
+		give_nickname = nick_the_wise_elven
+	}
+	option = {
+		name = nick_ane_own_irisse_opt
+		trigger = { this = character:lineoffingolfin3 NOT = { has_nickname = nick_ane_own_irisse } }
+		give_nickname = nick_ane_own_irisse
+	}
+	option = {
+		name = nick_the_white_lady
+		trigger = { this = character:lineoffingolfin3 NOT = { has_nickname = nick_the_white_lady } }
+		give_nickname = nick_the_white_lady
+	}
+	option = {
+		name = nick_ane_own_itarille_opt
+		trigger = { this = character:lineoffingolfin5 NOT = { has_nickname = nick_ane_own_itarille } }
+		give_nickname = nick_ane_own_itarille
+	}
+	option = {
+		name = nick_celebrindal
+		trigger = { this = character:lineoffingolfin5 NOT = { has_nickname = nick_celebrindal } }
+		give_nickname = nick_celebrindal
+	}
+	option = {
+		name = nick_ane_own_findarato_opt
+		trigger = { this = character:lineoffinarfin1 NOT = { has_nickname = nick_ane_own_findarato } }
+		give_nickname = nick_ane_own_findarato
+	}
+	option = {
+		name = nick_ane_own_angamaite_opt
+		trigger = { this = character:lineoffinarfin2 NOT = { has_nickname = nick_ane_own_angamaite } }
+		give_nickname = nick_ane_own_angamaite
+	}
+	option = {
+		name = nick_ane_own_angarato_opt
+		trigger = { this = character:lineoffinarfin2 NOT = { has_nickname = nick_ane_own_angarato } }
+		give_nickname = nick_ane_own_angarato
+	}
+	option = {
+		name = nick_ane_own_aikanaro_opt
+		trigger = { this = character:lineoffinarfin4 NOT = { has_nickname = nick_ane_own_aikanaro } }
+		give_nickname = nick_ane_own_aikanaro
+	}
+	option = {
+		name = nick_ane_own_alatariel_opt
+		trigger = { this = character:lineoffinarfin5 NOT = { has_nickname = nick_ane_own_alatariel } }
+		give_nickname = nick_ane_own_alatariel
+	}
+	option = {
+		name = nick_ane_own_artanis_opt
+		trigger = { this = character:lineoffinarfin5 NOT = { has_nickname = nick_ane_own_artanis } }
+		give_nickname = nick_ane_own_artanis
+	}
+	option = {
+		name = nick_ane_own_nerwen_opt
+		trigger = { this = character:lineoffinarfin5 NOT = { has_nickname = nick_ane_own_nerwen } }
+		give_nickname = nick_ane_own_nerwen
+	}
+	option = {
+		name = ane.keep
+		custom_tooltip = ane.keep.tt
+	}
+}
+
+# A child is born and named. Root: the player parent.
+ane.0040 = {
+	type = character_event
+	title = ane.0040.t
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { scope:ane_child.mother ?= root } desc = ane.0040.desc_mother }
+			desc = ane.0040.desc
+		}
+	}
+	theme = elven
+	left_portrait = { character = scope:ane_child animation = idle }
+	option = {
+		name = ane.0040.a
+		scope:ane_child = { ane_take_amilesse = yes }
+	}
+	option = {
+		name = ane.0040.b
+		custom_tooltip = ane.0040.b.tt
+	}
+}
+
+# A grown character remembers the mother-name.
+ane.0041 = {
+	type = character_event
+	title = ane.0041.t
+	desc = ane.0041.desc
+	theme = elven
+	left_portrait = { character = root animation = personality_rational }
+	right_portrait = { character = root.mother trigger = { exists = mother } animation = personality_compassionate }
+	option = {
+		name = ane.0041.a
+		ane_take_amilesse = yes
+	}
+	option = {
+		name = ane.0040.b
+		custom_tooltip = ane.0040.b.tt
+	}
+}
+

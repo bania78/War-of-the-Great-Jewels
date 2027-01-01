@@ -1,0 +1,626 @@
+﻿# Anessi (generated).
+
+# Tolkien's own names for his own people, before the random pool reaches them.
+ane_lore_names = {
+	character:lineoffinwe3 ?= {
+		if = {
+			limit = { is_alive = yes is_ai = yes is_adult = yes has_any_nickname = no }
+			give_nickname = nick_ane_own_curufinwe
+		}
+	}
+	character:lineoffinwe5 ?= {
+		if = {
+			limit = { is_alive = yes is_ai = yes is_adult = yes has_any_nickname = no }
+			give_nickname = nick_ane_own_arakano
+		}
+	}
+	character:lineoffinwe7 ?= {
+		if = {
+			limit = { is_alive = yes is_ai = yes is_adult = yes has_any_nickname = no }
+			give_nickname = nick_ane_own_lalwende
+		}
+	}
+	character:lineoffeanor10 ?= {
+		if = {
+			limit = { is_alive = yes is_ai = yes is_adult = yes has_any_nickname = no }
+			give_nickname = nick_ane_own_telperinquar
+		}
+	}
+	character:lineoffinarfin1 ?= {
+		if = {
+			limit = { is_alive = yes is_ai = yes is_adult = yes has_any_nickname = no }
+			give_nickname = nick_ane_own_findarato
+		}
+	}
+	character:lineoffinarfin2 ?= {
+		if = {
+			limit = { is_alive = yes is_ai = yes is_adult = yes has_any_nickname = no }
+			give_nickname = nick_ane_own_angamaite
+		}
+	}
+	character:lineoffinarfin4 ?= {
+		if = {
+			limit = { is_alive = yes is_ai = yes is_adult = yes has_any_nickname = no }
+			give_nickname = nick_ane_own_aikanaro
+		}
+	}
+	character:lineoffinarfin5 ?= {
+		if = {
+			limit = { is_alive = yes is_ai = yes is_adult = yes has_any_nickname = no }
+			give_nickname = nick_ane_own_artanis
+		}
+	}
+}
+
+# What the mother saw. Sets ane_fate (which other mods may read) and the mother-name that goes with it.
+ane_roll_fate = {
+	clear_saved_scope = ane_twin
+	random_sibling = {
+		limit = { is_twin_of = prev has_variable = ane_fate }
+		save_scope_as = ane_twin
+	}
+	if = {	# twins are born under one foresight, and may share the one name
+		limit = { exists = scope:ane_twin }
+		set_variable = { name = ane_fate value = scope:ane_twin.var:ane_fate }
+		if = {
+			limit = { scope:ane_twin = { has_variable = ane_amilesse } ane_same_sex_as_twin = yes ane_of_a_named_house = no }
+			random = {
+				chance = 50
+				set_variable = { name = ane_amilesse value = scope:ane_twin.var:ane_amilesse }
+			}
+		}
+	}
+	else = {
+		random_list = {
+			10 = {
+				modifier = { add = 10 OR = { learning >= 14 has_trait = scholar } }
+				modifier = { add = 15 mother ?= { var:ane_fate ?= flag:light } }
+				set_variable = { name = ane_fate value = flag:light }
+			}
+			10 = {
+				modifier = { add = 10 OR = { culture = culture:teleri has_trait = lifestyle_traveler } }
+				modifier = { add = 15 mother ?= { var:ane_fate ?= flag:sea } }
+				set_variable = { name = ane_fate value = flag:sea }
+			}
+			10 = {
+				modifier = { add = 10 OR = { has_trait = zealous has_trait = loyal has_trait = just } }
+				modifier = { add = 15 mother ?= { var:ane_fate ?= flag:devotion } }
+				set_variable = { name = ane_fate value = flag:devotion }
+			}
+			10 = {
+				modifier = { add = 10 OR = { has_trait = ambitious has_trait = wrathful has_trait = brave } }
+				modifier = { add = 15 mother ?= { var:ane_fate ?= flag:doom } }
+				set_variable = { name = ane_fate value = flag:doom }
+			}
+		}
+	}
+	if = {	# otherwise no two of one kindred bear the same mother-name
+		limit = { NOT = { has_variable = ane_amilesse } }
+		if = {
+			limit = { this = character:lineoffinwe5 }
+			set_variable = { name = ane_amilesse value = flag:own_arakano }
+		}
+		else_if = {
+			limit = { this = character:lineoffinwe7 }
+			set_variable = { name = ane_amilesse value = flag:own_lalwende }
+		}
+		else_if = {
+			limit = { this = character:lineoffeanor1 }
+			set_variable = { name = ane_amilesse value = flag:own_maitimo }
+		}
+		else_if = {
+			limit = { this = character:lineoffeanor2 }
+			set_variable = { name = ane_amilesse value = flag:own_makalaure }
+		}
+		else_if = {
+			limit = { this = character:lineoffeanor3 }
+			set_variable = { name = ane_amilesse value = flag:own_tyelkormo }
+		}
+		else_if = {
+			limit = { this = character:lineoffeanor4 }
+			set_variable = { name = ane_amilesse value = flag:own_carnistir }
+		}
+		else_if = {
+			limit = { this = character:lineoffeanor6 }
+			set_variable = { name = ane_amilesse value = flag:own_atarinke }
+		}
+		else_if = {
+			limit = { this = character:lineoffinarfin4 }
+			set_variable = { name = ane_amilesse value = flag:own_aikanaro }
+		}
+		else_if = {
+			limit = { this = character:lineoffinarfin5 }
+			set_variable = { name = ane_amilesse value = flag:own_nerwen }
+		}
+		else_if = { limit = { ane_of_a_named_house = yes } }	# Tolkien gave no mother-name: none is made up
+		else_if = {
+			limit = { var:ane_fate ?= flag:light is_female = no }
+			random_list = {
+				10 = { trigger = { ane_amil_free_elentir = yes } set_variable = { name = ane_amilesse value = flag:am_elentir } }
+				10 = { trigger = { ane_amil_free_anardil = yes } set_variable = { name = ane_amilesse value = flag:am_anardil } }
+				10 = { trigger = { ane_amil_free_calion = yes } set_variable = { name = ane_amilesse value = flag:am_calion } }
+			}
+		}
+		else_if = {
+			limit = { var:ane_fate ?= flag:light is_female = yes }
+			random_list = {
+				10 = { trigger = { ane_amil_free_ancalime = yes } set_variable = { name = ane_amilesse value = flag:am_ancalime } }
+				10 = { trigger = { ane_amil_free_isilme = yes } set_variable = { name = ane_amilesse value = flag:am_isilme } }
+			}
+		}
+		else_if = {
+			limit = { var:ane_fate ?= flag:sea is_female = no }
+			random_list = {
+				10 = { trigger = { ane_amil_free_earendur = yes } set_variable = { name = ane_amilesse value = flag:am_earendur } }
+				10 = { trigger = { ane_amil_free_ciryon = yes } set_variable = { name = ane_amilesse value = flag:am_ciryon } }
+				10 = { trigger = { ane_amil_free_falastur = yes } set_variable = { name = ane_amilesse value = flag:am_falastur } }
+			}
+		}
+		else_if = {
+			limit = { var:ane_fate ?= flag:sea is_female = yes }
+			random_list = {
+				10 = { trigger = { ane_amil_free_uineniel = yes } set_variable = { name = ane_amilesse value = flag:am_uineniel } }
+				10 = { trigger = { ane_amil_free_ailinel = yes } set_variable = { name = ane_amilesse value = flag:am_ailinel } }
+			}
+		}
+		else_if = {
+			limit = { var:ane_fate ?= flag:devotion is_female = no }
+			random_list = {
+				10 = { trigger = { ane_amil_free_valandil = yes } set_variable = { name = ane_amilesse value = flag:am_valandil } }
+				10 = { trigger = { ane_amil_free_amandil = yes } set_variable = { name = ane_amilesse value = flag:am_amandil } }
+				10 = { trigger = { ane_amil_free_aulendil = yes } set_variable = { name = ane_amilesse value = flag:am_aulendil } }
+			}
+		}
+		else_if = {
+			limit = { var:ane_fate ?= flag:devotion is_female = yes }
+			random_list = {
+				10 = { trigger = { ane_amil_free_almiel = yes } set_variable = { name = ane_amilesse value = flag:am_almiel } }
+				10 = { trigger = { ane_amil_free_yavien = yes } set_variable = { name = ane_amilesse value = flag:am_yavien } }
+			}
+		}
+		else_if = {
+			limit = { var:ane_fate ?= flag:doom is_female = no }
+			random_list = {
+				10 = { trigger = { ane_amil_free_umbarto = yes } set_variable = { name = ane_amilesse value = flag:am_umbarto } }
+				10 = { trigger = { ane_amil_free_ohtar = yes } set_variable = { name = ane_amilesse value = flag:am_ohtar } }
+				10 = { trigger = { ane_amil_free_narmacil = yes } set_variable = { name = ane_amilesse value = flag:am_narmacil } }
+			}
+		}
+		else_if = {
+			limit = { var:ane_fate ?= flag:doom is_female = yes }
+			random_list = {
+				10 = { trigger = { ane_amil_free_firiel = yes } set_variable = { name = ane_amilesse value = flag:am_firiel } }
+			}
+		}
+	}
+}
+
+ane_take_amilesse = {
+	if = {
+		limit = { var:ane_amilesse ?= flag:own_arakano }
+		give_nickname = nick_ane_own_arakano
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:own_lalwende }
+		give_nickname = nick_ane_own_lalwende
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:own_maitimo }
+		give_nickname = nick_ane_own_maitimo
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:own_makalaure }
+		give_nickname = nick_ane_own_makalaure
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:own_tyelkormo }
+		give_nickname = nick_ane_own_tyelkormo
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:own_carnistir }
+		give_nickname = nick_ane_own_carnistir
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:own_atarinke }
+		give_nickname = nick_ane_own_atarinke
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:own_aikanaro }
+		give_nickname = nick_ane_own_aikanaro
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:own_nerwen }
+		give_nickname = nick_ane_own_nerwen
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_elentir }
+		give_nickname = nick_ane_am_elentir
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_anardil }
+		give_nickname = nick_ane_am_anardil
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_calion }
+		give_nickname = nick_ane_am_calion
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_ancalime }
+		give_nickname = nick_ane_am_ancalime
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_isilme }
+		give_nickname = nick_ane_am_isilme
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_earendur }
+		give_nickname = nick_ane_am_earendur
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_ciryon }
+		give_nickname = nick_ane_am_ciryon
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_falastur }
+		give_nickname = nick_ane_am_falastur
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_uineniel }
+		give_nickname = nick_ane_am_uineniel
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_ailinel }
+		give_nickname = nick_ane_am_ailinel
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_valandil }
+		give_nickname = nick_ane_am_valandil
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_amandil }
+		give_nickname = nick_ane_am_amandil
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_aulendil }
+		give_nickname = nick_ane_am_aulendil
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_almiel }
+		give_nickname = nick_ane_am_almiel
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_yavien }
+		give_nickname = nick_ane_am_yavien
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_umbarto }
+		give_nickname = nick_ane_am_umbarto
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_ohtar }
+		give_nickname = nick_ane_am_ohtar
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_narmacil }
+		give_nickname = nick_ane_am_narmacil
+	}
+	else_if = {
+		limit = { var:ane_amilesse ?= flag:am_firiel }
+		give_nickname = nick_ane_am_firiel
+	}
+}
+
+ane_take_offer = {
+	if = {
+		limit = { var:ane_offer ?= flag:tamo }
+		give_nickname = nick_ane_tamo
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:maciltan }
+		give_nickname = nick_ane_maciltan
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:turmatan }
+		give_nickname = nick_ane_turmatan
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:miretan }
+		give_nickname = nick_ane_miretan
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:maltatan }
+		give_nickname = nick_ane_maltatan
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:telpetan }
+		give_nickname = nick_ane_telpetan
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:samno }
+		give_nickname = nick_ane_samno
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:ostotan }
+		give_nickname = nick_ane_ostotan
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:ingolmo }
+		give_nickname = nick_ane_ingolmo
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:nolmo }
+		give_nickname = nick_ane_nolmo
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:lambengolmo }
+		give_nickname = nick_ane_lambengolmo
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:lindo }
+		give_nickname = nick_ane_lindo
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:canya }
+		give_nickname = nick_ane_canya
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:astaldo }
+		give_nickname = nick_ane_astaldo
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:nacil }
+		give_nickname = nick_ane_nacil
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:orcodacil }
+		give_nickname = nick_ane_orcodacil
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:eldadacil }
+		give_nickname = nick_ane_eldadacil
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:andamacil }
+		give_nickname = nick_ane_andamacil
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:angaina }
+		give_nickname = nick_ane_angaina
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:cano }
+		give_nickname = nick_ane_cano
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:cundo }
+		give_nickname = nick_ane_cundo
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:tirno }
+		give_nickname = nick_ane_tirno
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:voronda }
+		give_nickname = nick_ane_voronda
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:voronwa }
+		give_nickname = nick_ane_voronwa
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:tulca }
+		give_nickname = nick_ane_tulca
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:faila }
+		give_nickname = nick_ane_faila
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:nilda }
+		give_nickname = nick_ane_nilda
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:arata }
+		give_nickname = nick_ane_arata
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:maite }
+		give_nickname = nick_ane_maite
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:alassea }
+		give_nickname = nick_ane_alassea
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:herenya }
+		give_nickname = nick_ane_herenya
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:telpelambe }
+		give_nickname = nick_ane_telpelambe
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:uruite }
+		give_nickname = nick_ane_uruite
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:rusea }
+		give_nickname = nick_ane_rusea
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:nwalca }
+		give_nickname = nick_ane_nwalca
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:aica }
+		give_nickname = nick_ane_aica
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:ulca }
+		give_nickname = nick_ane_ulca
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:hunya }
+		give_nickname = nick_ane_hunya
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:angayanda }
+		give_nickname = nick_ane_angayanda
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:caurea }
+		give_nickname = nick_ane_caurea
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:milca }
+		give_nickname = nick_ane_milca
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:orna }
+		give_nickname = nick_ane_orna
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:lenca }
+		give_nickname = nick_ane_lenca
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:auco }
+		give_nickname = nick_ane_auco
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:alcarin }
+		give_nickname = nick_ane_alcarin
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:vanima }
+		give_nickname = nick_ane_vanima
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:halla }
+		give_nickname = nick_ane_halla
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:polda }
+		give_nickname = nick_ane_polda
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:quilda }
+		give_nickname = nick_ane_quilda
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:eressea }
+		give_nickname = nick_ane_eressea
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:ranen }
+		give_nickname = nick_ane_ranen
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:ciryamo }
+		give_nickname = nick_ane_ciryamo
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:faron }
+		give_nickname = nick_ane_faron
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:rusco }
+		give_nickname = nick_ane_rusco
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:fion }
+		give_nickname = nick_ane_fion
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:tiuca }
+		give_nickname = nick_ane_tiuca
+	}
+	else_if = {
+		limit = { var:ane_offer ?= flag:uvanima }
+		give_nickname = nick_ane_uvanima
+	}
+}
+
+# One name, from what the bearer has earned; sometimes the one enemies use. Then someone to have said it.
+ane_draw_name = {
+	remove_variable = ane_offer
+	random_list = {
+		30 = {
+			trigger = { ane_bad_earned = yes }
+			modifier = { factor = 1.5 var:ane_fate ?= flag:doom }
+			random_list = {
+				10 = { trigger = { ane_need_eldadacil = yes } set_variable = { name = ane_offer value = flag:eldadacil } }
+				10 = { trigger = { ane_need_rusea = yes } set_variable = { name = ane_offer value = flag:rusea } }
+				10 = { trigger = { ane_need_nwalca = yes } set_variable = { name = ane_offer value = flag:nwalca } }
+				10 = { trigger = { ane_need_aica = yes } set_variable = { name = ane_offer value = flag:aica } }
+				10 = { trigger = { ane_need_ulca = yes } set_variable = { name = ane_offer value = flag:ulca } }
+				10 = { trigger = { ane_need_hunya = yes } set_variable = { name = ane_offer value = flag:hunya } }
+				10 = { trigger = { ane_need_angayanda = yes } set_variable = { name = ane_offer value = flag:angayanda } }
+				10 = { trigger = { ane_need_caurea = yes } set_variable = { name = ane_offer value = flag:caurea } }
+				10 = { trigger = { ane_need_milca = yes } set_variable = { name = ane_offer value = flag:milca } }
+				10 = { trigger = { ane_need_orna = yes } set_variable = { name = ane_offer value = flag:orna } }
+				10 = { trigger = { ane_need_lenca = yes } set_variable = { name = ane_offer value = flag:lenca } }
+				10 = { trigger = { ane_need_auco = yes } set_variable = { name = ane_offer value = flag:auco } }
+				10 = { trigger = { ane_need_tiuca = yes } set_variable = { name = ane_offer value = flag:tiuca } }
+				10 = { trigger = { ane_need_uvanima = yes } set_variable = { name = ane_offer value = flag:uvanima } }
+			}
+		}
+		70 = {
+			trigger = { ane_good_earned = yes }
+			random_list = {
+				10 = { trigger = { ane_need_tamo = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:tamo } }
+				10 = { trigger = { ane_need_maciltan = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:maciltan } }
+				10 = { trigger = { ane_need_turmatan = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:turmatan } }
+				10 = { trigger = { ane_need_miretan = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:miretan } }
+				10 = { trigger = { ane_need_maltatan = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:maltatan } }
+				10 = { trigger = { ane_need_telpetan = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:telpetan } }
+				10 = { trigger = { ane_need_samno = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:samno } }
+				10 = { trigger = { ane_need_ostotan = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:ostotan } }
+				10 = { trigger = { ane_need_ingolmo = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:ingolmo } }
+				10 = { trigger = { ane_need_nolmo = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:nolmo } }
+				10 = { trigger = { ane_need_lambengolmo = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:lambengolmo } }
+				10 = { trigger = { ane_need_lindo = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:lindo } }
+				10 = { trigger = { ane_need_canya = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:canya } }
+				10 = { trigger = { ane_need_astaldo = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:astaldo } }
+				10 = { trigger = { ane_need_nacil = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:nacil } }
+				10 = { trigger = { ane_need_orcodacil = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:orcodacil } }
+				10 = { trigger = { ane_need_andamacil = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:andamacil } }
+				10 = { trigger = { ane_need_angaina = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:angaina } }
+				10 = { trigger = { ane_need_cano = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:cano } }
+				10 = { trigger = { ane_need_cundo = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:cundo } }
+				10 = { trigger = { ane_need_tirno = yes } modifier = { factor = 3 var:ane_fate ?= flag:doom } set_variable = { name = ane_offer value = flag:tirno } }
+				10 = { trigger = { ane_need_voronda = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:voronda } }
+				10 = { trigger = { ane_need_voronwa = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:voronwa } }
+				10 = { trigger = { ane_need_tulca = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:tulca } }
+				10 = { trigger = { ane_need_faila = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:faila } }
+				10 = { trigger = { ane_need_nilda = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:nilda } }
+				10 = { trigger = { ane_need_arata = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:arata } }
+				10 = { trigger = { ane_need_maite = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } set_variable = { name = ane_offer value = flag:maite } }
+				10 = { trigger = { ane_need_alassea = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:alassea } }
+				10 = { trigger = { ane_need_herenya = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:herenya } }
+				10 = { trigger = { ane_need_telpelambe = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:telpelambe } }
+				10 = { trigger = { ane_need_uruite = yes } modifier = { factor = 3 var:ane_fate ?= flag:light } modifier = { factor = 3 var:ane_fate ?= flag:devotion } set_variable = { name = ane_offer value = flag:uruite } }
+				10 = { trigger = { ane_need_alcarin = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:alcarin } }
+				10 = { trigger = { ane_need_vanima = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:vanima } }
+				10 = { trigger = { ane_need_halla = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:halla } }
+				10 = { trigger = { ane_need_polda = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:polda } }
+				10 = { trigger = { ane_need_quilda = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:quilda } }
+				10 = { trigger = { ane_need_eressea = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:eressea } }
+				10 = { trigger = { ane_need_ranen = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:ranen } }
+				10 = { trigger = { ane_need_ciryamo = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:ciryamo } }
+				10 = { trigger = { ane_need_faron = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:faron } }
+				10 = { trigger = { ane_need_rusco = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:rusco } }
+				10 = { trigger = { ane_need_fion = yes } modifier = { factor = 3 var:ane_fate ?= flag:sea } set_variable = { name = ane_offer value = flag:fion } }
+			}
+		}
+	}
+	every_courtier_or_guest = { limit = { is_adult = yes is_ai = yes } add_to_temporary_list = ane_voices }
+	every_vassal = { limit = { is_adult = yes is_ai = yes } add_to_temporary_list = ane_voices }
+	if = {
+		limit = { ane_offer_is_bad = yes }
+		random_in_list = { list = ane_voices limit = { opinion = { target = root value <= 0 } } save_scope_as = ane_namer }
+	}
+	else = {
+		random_in_list = { list = ane_voices limit = { opinion = { target = root value >= 10 } } save_scope_as = ane_namer }
+	}
+}

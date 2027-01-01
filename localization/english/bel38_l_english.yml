@@ -5,6 +5,8 @@
  bel38.2.t: "The Doom of Mandos"
  bel38.2.desc: "Torches dip one by one on the ice. Mandos stands before us. “The blood spilt at Alqualondë shall follow you beyond the sea. Distrust shall grow between your houses. The gates of Valinor are closed to you.”"
  bel38.2.a: "I have heard the sentence."
+ bel38_defied_doom_opinion: "Answered the Doom with Defiance"
+ bel38.2.oath: "“We have sworn, and not lightly. This Oath we will keep.”"
  bel38.3.t: "Finarfin returns to Tirion"
  bel38.3.desc: "Finarfin turns his banners towards Tirion. “Olwë is my wife’s father. I will not lead my people against him.” His sons remain with Fingolfin. His host follows him home, and our alliance ends."
  bel38.3.a: "Let my brother take up his crown."

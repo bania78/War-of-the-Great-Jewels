@@ -1,0 +1,49 @@
+namespace = hom_herald
+
+# The messenger of Manwe as the host sets out (Annals of Aman 140-143). For Feanor, after the Oath: it waits
+# until he is on the road (up to ten days), then fires. His answer is heard in Alqualonde before he gets
+# there: the flags are read where Olwe weighs lending the ships.
+hom_herald.0 = {
+	type = character_event
+	hidden = yes
+	trigger = { is_alive = yes NOT = { has_character_flag = hom_herald_met } }
+	immediate = {
+		if = {
+			limit = { OR = { exists = current_travel_plan has_character_flag = hom_herald_wait_8 } }
+			add_character_flag = hom_herald_met
+			trigger_event = hom_herald.1
+		}
+		else = {
+			if = { limit = { has_character_flag = hom_herald_wait_4 } add_character_flag = { flag = hom_herald_wait_8 days = 30 } }
+			else_if = { limit = { has_character_flag = hom_herald_waiting } add_character_flag = { flag = hom_herald_wait_4 days = 30 } }
+			else = { add_character_flag = { flag = hom_herald_waiting days = 30 } }
+			trigger_event = { id = hom_herald.0 days = 3 }
+		}
+	}
+}
+hom_herald.1 = {
+	type = character_event
+	title = hom_herald.1.t
+	desc = hom_herald.1.desc
+	theme = elven
+	left_portrait = { character = root animation = personality_bold }
+	right_portrait = { character = character:lineofeonwe trigger = { exists = character:lineofeonwe } animation = personality_honorable }
+	trigger = { is_alive = yes }
+	option = {	# as he answered
+		name = hom_herald.1.a
+		custom_tooltip = hom_herald.1.a.tt
+		add_character_flag = hom_herald_defied
+		add_prestige = medium_prestige_gain
+		add_piety = medium_piety_loss
+		add_character_modifier = { modifier = hom_herald_over_ruled_modifier years = 5 }
+		custom_tooltip = hom_herald.1.olwe_worse
+		ai_chance = { base = 100 }
+	}
+	option = {	# a soft answer
+		name = hom_herald.1.b
+		add_character_flag = hom_herald_heeded
+		add_stress = medium_stress_gain
+		custom_tooltip = hom_herald.1.olwe_better
+		ai_chance = { base = 0 }
+	}
+}

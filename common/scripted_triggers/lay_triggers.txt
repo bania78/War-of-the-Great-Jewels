@@ -1,0 +1,9 @@
+﻿# The Matter of Song (generated).
+# A house whose deeds are kept: one with a living player in it.
+lay_house_is_sung = {
+	exists = house
+	house = {
+		has_variable = lay_begun
+		any_house_member = { is_ai = no is_alive = yes }
+	}
+}

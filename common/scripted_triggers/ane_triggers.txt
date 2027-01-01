@@ -1,0 +1,204 @@
+﻿# Anessi (generated).
+ane_uses_anessi = { culture = { has_cultural_pillar = heritage_calaquendi } }
+# By-names the history gives these three share a key with common nicknames: leave them be.
+ane_has_lore_name = {
+	OR = {
+		AND = { this = character:lineoffeanor1 has_nickname = nick_the_tall }
+		AND = { this = character:lineoffeanor3 has_nickname = nick_the_fair }
+		AND = { this = character:lineoffingolfin1 has_nickname = nick_the_valiant }
+	}
+}
+ane_of_a_named_house = { OR = { this = character:lineoffinwe3 this = character:lineoffinwe5 this = character:lineoffinwe8 this = character:lineoffinwe7 this = character:lineoffeanor1 this = character:lineoffeanor2 this = character:lineoffeanor3 this = character:lineoffeanor4 this = character:lineoffeanor6 this = character:lineoffeanor8 this = character:lineoffeanor9 this = character:lineoffeanor10 this = character:lineoffingolfin1 this = character:lineoffingolfin2 this = character:lineoffingolfin3 this = character:lineoffingolfin5 this = character:lineoffinarfin1 this = character:lineoffinarfin2 this = character:lineoffinarfin4 this = character:lineoffinarfin5 } }
+ane_need_tamo = { NOR = { has_nickname = nick_ane_tamo has_nickname = nick_of_the_forge has_nickname = nick_the_blacksmith has_nickname = nick_the_forgemaster has_nickname = nick_the_whitesmith has_nickname = nick_the_brightsmith has_nickname = nick_the_anchorsmith has_nickname = nick_the_hammerbound has_nickname = nick_the_forgewed } has_trait = lifestyle_artifact_crafting }
+ane_need_maciltan = { NOR = { has_nickname = nick_ane_maciltan has_nickname = nick_the_bladesmith } has_trait = lifestyle_artifact_crafting prowess >= 14 }
+ane_need_turmatan = { NOR = { has_nickname = nick_ane_turmatan has_nickname = nick_the_armoursmith } has_trait = lifestyle_artifact_crafting martial >= 12 }
+ane_need_miretan = { NOR = { has_nickname = nick_ane_miretan has_nickname = nick_the_lapidary has_nickname = nick_the_jeweler } has_trait = lifestyle_artifact_crafting learning >= 14 }
+ane_need_maltatan = { NOR = { has_nickname = nick_ane_maltatan has_nickname = nick_the_goldsmith has_nickname = nick_the_aurifaber } has_trait = lifestyle_artifact_crafting stewardship >= 14 }
+ane_need_telpetan = { NOR = { has_nickname = nick_ane_telpetan has_nickname = nick_the_silversmith } has_trait = lifestyle_artifact_crafting diplomacy >= 14 }
+ane_need_samno = { NOR = { has_nickname = nick_ane_samno has_nickname = nick_the_carpenter has_nickname = nick_the_builder has_nickname = nick_the_architect } has_trait = architect }
+ane_need_ostotan = { NOR = { has_nickname = nick_ane_ostotan has_nickname = nick_the_castle_builder has_nickname = nick_the_city_builder has_nickname = nick_the_fortress_builder } stewardship >= 16 OR = { has_trait = architect has_trait = administrator } }
+ane_need_ingolmo = { NOR = { has_nickname = nick_ane_ingolmo has_nickname = nick_loremaster has_nickname = nick_archivist } has_trait = scholar }
+ane_need_nolmo = { NOR = { has_nickname = nick_ane_nolmo has_nickname = nick_the_sage has_nickname = nick_the_enlightened has_nickname = nick_the_philosopher } learning >= 18 }
+ane_need_lambengolmo = { NOR = { has_nickname = nick_ane_lambengolmo has_nickname = nick_the_linguist } learning >= 16 diplomacy >= 12 }
+ane_need_lindo = { NOR = { has_nickname = nick_ane_lindo has_nickname = nick_the_bard has_nickname = nick_the_troubadour has_nickname = nick_the_rhymer } has_trait = lifestyle_poet }
+ane_need_canya = { NOR = { has_nickname = nick_ane_canya has_nickname = nick_the_bold has_nickname = nick_the_brave } has_trait = brave }
+ane_need_astaldo = { NOR = { has_nickname = nick_ane_astaldo has_nickname = nick_the_valiant has_nickname = nick_the_courageous has_nickname = nick_the_fearless } has_trait = brave prowess >= 16 }
+ane_need_nacil = { NOR = { has_nickname = nick_ane_nacil has_nickname = nick_the_conqueror has_nickname = nick_the_victorious has_nickname = nick_the_triumphant has_nickname = nick_the_vanquisher has_nickname = nick_the_undefeated } martial >= 18 }
+ane_need_orcodacil = { NOR = { has_nickname = nick_ane_orcodacil has_nickname = nick_orc_slayer has_nickname = nick_orcslayer } any_killed_character = { is_orc = yes } }
+ane_need_eldadacil = { NOR = { has_nickname = nick_ane_eldadacil has_nickname = nick_elf_slayer_bad has_nickname = nick_elf_slayer } any_killed_character = { is_elf = yes } }
+ane_need_andamacil = { NOR = { has_nickname = nick_ane_andamacil has_nickname = nick_longsword } prowess >= 20 }
+ane_need_angaina = { NOR = { has_nickname = nick_ane_angaina has_nickname = nick_the_ironside has_nickname = nick_the_iron_wearer } OR = { has_trait = strong AND = { has_trait = stubborn prowess >= 12 } } }
+ane_need_cano = { NOR = { has_nickname = nick_ane_cano has_nickname = nick_the_tactician } martial >= 16 }
+ane_need_cundo = { NOR = { has_nickname = nick_ane_cundo has_nickname = nick_the_guardian has_nickname = nick_the_castellan } OR = { has_trait = overseer AND = { has_trait = diligent martial >= 12 } } }
+ane_need_tirno = { NOR = { has_nickname = nick_ane_tirno has_nickname = nick_the_vigilant } OR = { has_trait = patient has_trait = paranoid } }
+ane_need_voronda = { NOR = { has_nickname = nick_ane_voronda has_nickname = nick_the_loyal } OR = { has_trait = loyal has_trait = honest } }
+ane_need_voronwa = { NOR = { has_nickname = nick_ane_voronwa has_nickname = nick_the_persevering has_nickname = nick_the_resilient has_nickname = nick_the_unrelenting } has_trait = stubborn }
+ane_need_tulca = { NOR = { has_nickname = nick_ane_tulca has_nickname = nick_the_determined has_nickname = nick_the_stalwart has_nickname = nick_the_unyielding } has_trait = diligent }
+ane_need_faila = { NOR = { has_nickname = nick_ane_faila has_nickname = nick_the_just has_nickname = nick_the_righteous has_nickname = nick_the_honorable has_nickname = nick_the_justicar has_nickname = nick_the_generous has_nickname = nick_the_gracious has_nickname = nick_the_magnanimous has_nickname = nick_the_equitable has_nickname = nick_the_benevolent } OR = { has_trait = just has_trait = generous } }
+ane_need_nilda = { NOR = { has_nickname = nick_ane_nilda has_nickname = nick_the_affable has_nickname = nick_the_kind has_nickname = nick_the_compassionate has_nickname = nick_the_understanding } OR = { has_trait = gregarious has_trait = compassionate } }
+ane_need_arata = { NOR = { has_nickname = nick_ane_arata has_nickname = nick_the_noble } prestige_level >= 4 }
+ane_need_maite = { NOR = { has_nickname = nick_ane_maite has_nickname = nick_the_able } OR = { stewardship >= 20 prowess >= 20 } }
+ane_need_alassea = { NOR = { has_nickname = nick_ane_alassea has_nickname = nick_the_merry has_nickname = nick_the_jolly has_nickname = nick_the_jovial } has_trait = lifestyle_reveler }
+ane_need_herenya = { NOR = { has_nickname = nick_ane_herenya has_nickname = nick_the_lucky } has_trait = content }
+ane_need_telpelambe = { NOR = { has_nickname = nick_ane_telpelambe has_nickname = nick_the_silver_tongue has_nickname = nick_the_diplomat has_nickname = nick_the_eloquent } diplomacy >= 18 }
+ane_need_uruite = { NOR = { has_nickname = nick_ane_uruite has_nickname = nick_the_volcanic has_nickname = nick_the_hotspur } has_trait = ambitious OR = { has_trait = wrathful has_trait = impatient } }
+ane_need_rusea = { NOR = { has_nickname = nick_ane_rusea has_nickname = nick_the_wrathful has_nickname = nick_the_ill_tempered has_nickname = nick_the_angry has_nickname = nick_the_fury } has_trait = wrathful }
+ane_need_nwalca = { NOR = { has_nickname = nick_ane_nwalca has_nickname = nick_the_cruel has_nickname = nick_the_ruthless has_nickname = nick_the_merciless has_nickname = nick_the_heartless } OR = { has_trait = sadistic has_trait = callous } }
+ane_need_aica = { NOR = { has_nickname = nick_ane_aica has_nickname = nick_the_terrible has_nickname = nick_the_dreadful } dread >= 60 }
+ane_need_ulca = { NOR = { has_nickname = nick_ane_ulca has_nickname = nick_the_evil has_nickname = nick_the_wicked has_nickname = nick_the_depraved } has_trait = torturer }
+ane_need_hunya = { NOR = { has_nickname = nick_ane_hunya has_nickname = nick_the_accursed } OR = { has_trait = kinslayer_1 has_trait = kinslayer_2 has_trait = kinslayer_3 } }
+ane_need_angayanda = { NOR = { has_nickname = nick_ane_angayanda has_nickname = nick_the_unfortunate has_nickname = nick_the_unlucky } has_trait = depressed_1 }
+ane_need_caurea = { NOR = { has_nickname = nick_ane_caurea has_nickname = nick_the_timid has_nickname = nick_the_craven has_nickname = nick_the_trembling } has_trait = craven }
+ane_need_milca = { NOR = { has_nickname = nick_ane_milca has_nickname = nick_the_greedy has_nickname = nick_the_miser has_nickname = nick_moneybags } has_trait = greedy }
+ane_need_orna = { NOR = { has_nickname = nick_ane_orna has_nickname = nick_the_rash has_nickname = nick_the_reckless } has_trait = impatient }
+ane_need_lenca = { NOR = { has_nickname = nick_ane_lenca has_nickname = nick_the_sluggard has_nickname = nick_the_idle has_nickname = nick_the_indolent has_nickname = nick_the_slow has_nickname = nick_do_nothing } has_trait = lazy }
+ane_need_auco = { NOR = { has_nickname = nick_ane_auco has_nickname = nick_the_insane has_nickname = nick_the_mad } has_trait = lunatic_1 }
+ane_need_alcarin = { NOR = { has_nickname = nick_ane_alcarin has_nickname = nick_the_glorious has_nickname = nick_the_magnificent has_nickname = nick_the_splendorous } prestige_level >= 5 }
+ane_need_vanima = { NOR = { has_nickname = nick_ane_vanima has_nickname = nick_the_fair has_nickname = nick_the_beautiful has_nickname = nick_the_handsome } OR = { has_trait = beauty_good_1 has_trait = beauty_good_2 has_trait = beauty_good_3 } }
+ane_need_halla = { NOR = { has_nickname = nick_ane_halla has_nickname = nick_the_tall has_nickname = nick_the_giant has_nickname = nick_longshanks } OR = { has_trait = giant has_trait = physique_good_3 } }
+ane_need_polda = { NOR = { has_nickname = nick_ane_polda has_nickname = nick_the_strong has_nickname = nick_strongarm } has_trait = strong }
+ane_need_quilda = { NOR = { has_nickname = nick_ane_quilda has_nickname = nick_the_silent has_nickname = nick_the_shy } has_trait = shy }
+ane_need_eressea = { NOR = { has_nickname = nick_ane_eressea has_nickname = nick_the_hermit has_nickname = nick_the_recluse } has_trait = reclusive }
+ane_need_ranen = { NOR = { has_nickname = nick_ane_ranen has_nickname = nick_the_pilgrim } has_trait = lifestyle_traveler }
+ane_need_ciryamo = { NOR = { has_nickname = nick_ane_ciryamo has_nickname = nick_the_mariner has_nickname = nick_the_sailor has_nickname = nick_the_navigator } OR = { var:ane_fate ?= flag:sea AND = { culture = culture:teleri OR = { martial >= 12 stewardship >= 12 } } } }
+ane_need_faron = { NOR = { has_nickname = nick_ane_faron has_nickname = nick_the_hunter has_nickname = nick_the_venator } has_trait = lifestyle_hunter }
+ane_need_rusco = { NOR = { has_nickname = nick_ane_rusco has_nickname = nick_the_fox has_nickname = nick_the_sly has_nickname = nick_the_trickster } OR = { has_trait = deceitful has_trait = schemer } }
+ane_need_fion = { NOR = { has_nickname = nick_ane_fion has_nickname = nick_the_hawk } has_trait = lifestyle_hunter prowess >= 14 }
+ane_need_tiuca = { NOR = { has_nickname = nick_ane_tiuca has_nickname = nick_the_fat has_nickname = nick_the_corpulent has_nickname = nick_the_plump has_nickname = nick_the_rotund has_nickname = nick_the_stout } has_trait = gluttonous }
+ane_need_uvanima = { NOR = { has_nickname = nick_ane_uvanima has_nickname = nick_the_hideous has_nickname = nick_the_repulsive } OR = { has_trait = beauty_bad_1 has_trait = beauty_bad_2 has_trait = beauty_bad_3 } }
+ane_good_earned = {
+	OR = {
+		ane_need_tamo = yes
+		ane_need_maciltan = yes
+		ane_need_turmatan = yes
+		ane_need_miretan = yes
+		ane_need_maltatan = yes
+		ane_need_telpetan = yes
+		ane_need_samno = yes
+		ane_need_ostotan = yes
+		ane_need_ingolmo = yes
+		ane_need_nolmo = yes
+		ane_need_lambengolmo = yes
+		ane_need_lindo = yes
+		ane_need_canya = yes
+		ane_need_astaldo = yes
+		ane_need_nacil = yes
+		ane_need_orcodacil = yes
+		ane_need_andamacil = yes
+		ane_need_angaina = yes
+		ane_need_cano = yes
+		ane_need_cundo = yes
+		ane_need_tirno = yes
+		ane_need_voronda = yes
+		ane_need_voronwa = yes
+		ane_need_tulca = yes
+		ane_need_faila = yes
+		ane_need_nilda = yes
+		ane_need_arata = yes
+		ane_need_maite = yes
+		ane_need_alassea = yes
+		ane_need_herenya = yes
+		ane_need_telpelambe = yes
+		ane_need_uruite = yes
+		ane_need_alcarin = yes
+		ane_need_vanima = yes
+		ane_need_halla = yes
+		ane_need_polda = yes
+		ane_need_quilda = yes
+		ane_need_eressea = yes
+		ane_need_ranen = yes
+		ane_need_ciryamo = yes
+		ane_need_faron = yes
+		ane_need_rusco = yes
+		ane_need_fion = yes
+	}
+}
+ane_bad_earned = {
+	OR = {
+		ane_need_eldadacil = yes
+		ane_need_rusea = yes
+		ane_need_nwalca = yes
+		ane_need_aica = yes
+		ane_need_ulca = yes
+		ane_need_hunya = yes
+		ane_need_angayanda = yes
+		ane_need_caurea = yes
+		ane_need_milca = yes
+		ane_need_orna = yes
+		ane_need_lenca = yes
+		ane_need_auco = yes
+		ane_need_tiuca = yes
+		ane_need_uvanima = yes
+	}
+}
+ane_offer_is_bad = {
+	OR = {
+		var:ane_offer ?= flag:eldadacil
+		var:ane_offer ?= flag:rusea
+		var:ane_offer ?= flag:nwalca
+		var:ane_offer ?= flag:aica
+		var:ane_offer ?= flag:ulca
+		var:ane_offer ?= flag:hunya
+		var:ane_offer ?= flag:angayanda
+		var:ane_offer ?= flag:caurea
+		var:ane_offer ?= flag:milca
+		var:ane_offer ?= flag:orna
+		var:ane_offer ?= flag:lenca
+		var:ane_offer ?= flag:auco
+		var:ane_offer ?= flag:tiuca
+		var:ane_offer ?= flag:uvanima
+	}
+}
+ane_amil_free_elentir = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_elentir } } }
+ane_amil_free_anardil = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_anardil } } }
+ane_amil_free_calion = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_calion } } }
+ane_amil_free_ancalime = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_ancalime } } }
+ane_amil_free_isilme = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_isilme } } }
+ane_amil_free_earendur = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_earendur } } }
+ane_amil_free_ciryon = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_ciryon } } }
+ane_amil_free_falastur = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_falastur } } }
+ane_amil_free_uineniel = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_uineniel } } }
+ane_amil_free_ailinel = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_ailinel } } }
+ane_amil_free_valandil = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_valandil } } }
+ane_amil_free_amandil = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_amandil } } }
+ane_amil_free_aulendil = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_aulendil } } }
+ane_amil_free_almiel = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_almiel } } }
+ane_amil_free_yavien = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_yavien } } }
+ane_amil_free_umbarto = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_umbarto } } }
+ane_amil_free_ohtar = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_ohtar } } }
+ane_amil_free_narmacil = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_narmacil } } }
+ane_amil_free_firiel = { NOT = { any_close_or_extended_family_member = { is_alive = yes var:ane_amilesse ?= flag:am_firiel } } }
+ane_same_sex_as_twin = { OR = { AND = { is_female = yes scope:ane_twin = { is_female = yes } } AND = { is_female = no scope:ane_twin = { is_female = no } } } }
+ane_can_take_amilesse = {
+	has_variable = ane_amilesse
+	NOR = {
+		has_nickname = nick_ane_own_arakano
+		has_nickname = nick_ane_own_lalwende
+		has_nickname = nick_ane_own_maitimo
+		has_nickname = nick_ane_own_makalaure
+		has_nickname = nick_ane_own_tyelkormo
+		has_nickname = nick_ane_own_carnistir
+		has_nickname = nick_ane_own_atarinke
+		has_nickname = nick_ane_own_aikanaro
+		has_nickname = nick_ane_own_nerwen
+		has_nickname = nick_ane_am_elentir
+		has_nickname = nick_ane_am_anardil
+		has_nickname = nick_ane_am_calion
+		has_nickname = nick_ane_am_ancalime
+		has_nickname = nick_ane_am_isilme
+		has_nickname = nick_ane_am_earendur
+		has_nickname = nick_ane_am_ciryon
+		has_nickname = nick_ane_am_falastur
+		has_nickname = nick_ane_am_uineniel
+		has_nickname = nick_ane_am_ailinel
+		has_nickname = nick_ane_am_valandil
+		has_nickname = nick_ane_am_amandil
+		has_nickname = nick_ane_am_aulendil
+		has_nickname = nick_ane_am_almiel
+		has_nickname = nick_ane_am_yavien
+		has_nickname = nick_ane_am_umbarto
+		has_nickname = nick_ane_am_ohtar
+		has_nickname = nick_ane_am_narmacil
+		has_nickname = nick_ane_am_firiel
+	}
+}

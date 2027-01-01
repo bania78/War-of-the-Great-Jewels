@@ -1,0 +1,39 @@
+﻿# Anessi (generated). These only append to the game's own lists.
+on_game_start_after_lobby = { on_actions = { ane_on_yearly } }
+yearly_global_pulse = { on_actions = { ane_on_yearly } }
+ane_on_yearly = { effect = { ane_lore_names = yes } }
+
+# A child of the Calaquendi is born: the mother names it. Root: the child.
+on_birth_child = { on_actions = { ane_on_birth } }
+ane_on_birth = {
+	trigger = { ane_uses_anessi = yes }
+	effect = {
+		ane_roll_fate = yes
+		save_scope_as = ane_child
+		if = {
+			limit = { has_variable = ane_amilesse mother ?= { is_ai = no is_alive = yes } }
+			mother = { trigger_event = ane.0040 }
+		}
+		else_if = {
+			limit = { has_variable = ane_amilesse father ?= { is_ai = no is_alive = yes } }
+			father = { trigger_event = ane.0040 }
+		}
+		else_if = {
+			limit = { has_variable = ane_amilesse }
+			random = { chance = 30 ane_take_amilesse = yes }
+		}
+	}
+}
+
+# A player's character who was grown before this mod knew them remembers the name.
+yearly_playable_pulse = { on_actions = { ane_on_remember } }
+ane_on_remember = {
+	trigger = { is_ai = no is_adult = yes ane_uses_anessi = yes NOT = { has_variable = ane_fate } }
+	effect = {
+		ane_roll_fate = yes
+		if = {
+			limit = { ane_can_take_amilesse = yes }
+			trigger_event = { id = ane.0041 days = { 30 90 } }	# not on the birthday itself: the yearly pulse lands there and it is crowded
+		}
+	}
+}

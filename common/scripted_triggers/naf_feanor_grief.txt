@@ -1,0 +1,7 @@
+# Feanor, once the Silmarils are taken from Formenos, until the Oath is sworn.
+naf_feanor_before_oath = {
+	this = character:lineoffinwe3
+	has_global_variable = bel_formenos_done
+	NOT = { has_global_variable = bel_formenos_feanor_victory }
+	NOT = { has_global_variable = bel34_sworn }
+}

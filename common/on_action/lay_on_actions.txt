@@ -1,0 +1,70 @@
+﻿# The Matter of Song (generated). These only append to the game's own lists.
+on_war_won_attacker = { on_actions = { lay_on_war_won_attacker } }
+lay_on_war_won_attacker = { effect = { lay_record_war = { WINNER = scope:attacker LOSER = scope:defender } } }
+on_war_won_defender = { on_actions = { lay_on_war_won_defender } }
+lay_on_war_won_defender = { effect = { lay_record_war = { WINNER = scope:defender LOSER = scope:attacker } } }
+
+on_death = { on_actions = { lay_on_death } }
+lay_on_death = { effect = { lay_record_death = yes } }
+
+on_marriage = { on_actions = { lay_on_marriage } }
+lay_on_marriage = {
+	effect = {
+		lay_record_wedding = { ONE = root OTHER = scope:spouse }
+		scope:spouse = { lay_record_wedding = { ONE = scope:spouse OTHER = root } }
+	}
+}
+
+on_birth_child = { on_actions = { lay_on_birth } }
+lay_on_birth = {
+	trigger = { lay_house_is_sung = yes }
+	effect = {
+		house = {
+			lay_count = { VAR = lay_births }
+			if = {
+				limit = { OR = { var:lay_births = 1 var:lay_births = 4 } }
+				lay_new_stave = yes
+			}
+		}
+	}
+}
+
+on_imprison = { on_actions = { lay_on_imprison } }
+lay_on_imprison = {
+	trigger = { lay_house_is_sung = yes }
+	effect = {
+		save_scope_as = lay_new_captive
+		house = {
+			save_scope_as = lay_house
+			if = { limit = { NOR = { has_variable = lay_quiet has_variable = lay_quiet_captive } } set_variable = { name = lay_quiet value = yes years = 5 } set_variable = { name = lay_quiet_captive value = yes years = 25 } random_house_member = { limit = { is_ai = no is_alive = yes } trigger_event = { id = lay.0106 days = 1 } } }
+		}
+	}
+}
+
+# A harper asks leave to begin the lay, once the game is under way.
+yearly_playable_pulse = { on_actions = { lay_on_begin } }
+lay_on_begin = {
+	trigger = {
+		is_ai = no
+		years_from_game_start >= 2
+		house ?= { NOR = { has_variable = lay_begun has_variable = lay_declined } }
+	}
+	effect = { trigger_event = { id = lay.0002 days = { 200 320 } } }	# well clear of the birthday, where the yearly pulse lands
+}
+
+on_title_gain = { on_actions = { lay_on_title_gain } }
+lay_on_title_gain = {
+	trigger = {
+		scope:title.tier >= tier_kingdom
+		lay_house_is_sung = yes
+		house = { OR = { NOT = { has_variable = lay_tone_crown } var:lay_tone_crown = flag:none } }
+	}
+	effect = {
+		save_scope_as = lay_new_crowned
+		scope:title = { save_scope_as = lay_new_crown }
+		house = {
+			save_scope_as = lay_house
+			if = { limit = { NOR = { has_variable = lay_quiet has_variable = lay_quiet_crown } } set_variable = { name = lay_quiet value = yes years = 5 } set_variable = { name = lay_quiet_crown value = yes years = 25 } random_house_member = { limit = { is_ai = no is_alive = yes } trigger_event = { id = lay.0101 days = 1 } } }
+		}
+	}
+}

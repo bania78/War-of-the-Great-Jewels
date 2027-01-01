@@ -1,0 +1,4 @@
+naf_feanor_grief_bore_it_opinion = {
+	opinion = 15
+	years = 20
+}

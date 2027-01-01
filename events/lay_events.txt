@@ -1,0 +1,346 @@
+﻿namespace = lay
+
+# The lay as it stands. Root: the hearer.
+lay.0001 = {
+	type = character_event
+	title = lay.0001.t
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:lay_mourned } desc = lay.sung_mourning }
+			triggered_desc = { trigger = { exists = scope:lay_singer } desc = lay.sung_by }
+			desc = lay.sung
+		}
+		first_valid = {
+			triggered_desc = { trigger = { var:ane_fate ?= flag:light } desc = lay.proem_light }
+			triggered_desc = { trigger = { var:ane_fate ?= flag:sea } desc = lay.proem_sea }
+			triggered_desc = { trigger = { var:ane_fate ?= flag:devotion } desc = lay.proem_devotion }
+			triggered_desc = { trigger = { var:ane_fate ?= flag:doom } desc = lay.proem_doom }
+			desc = lay.proem
+		}
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel_dark_trees_fallen game_start_date = 5118.3.20 } } desc = lay.canon_trees }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel_formenos_finwe_slain game_start_date = 5118.3.20 } } desc = lay.canon_finwe }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel34_sworn game_start_date = 5118.3.20 } } desc = lay.canon_oath }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel34_port_war game_start_date = 5118.3.20 } } desc = lay.canon_havens }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel38_doom_pronounced game_start_date = 5118.3.20 } } desc = lay.canon_doom }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel39_betrayed game_start_date = 5118.3.20 } } desc = lay.canon_ships }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel114_ice_departed game_start_date = 5118.3.20 } } desc = lay.canon_ice }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel_first_sunrise_year game_start_date = 5118.3.20 } } desc = lay.canon_sun }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = bel_awake_fired game_start_date = 5118.3.20 } } desc = lay.canon_men }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = belalpha39_feanor_death_announced game_start_date = 5118.3.20 } } desc = lay.canon_feanor }
+		triggered_desc = { trigger = { is_elf = yes OR = { has_global_variable = belalpha35_rescue_done game_start_date = 5118.3.20 } } desc = lay.canon_rescue }
+		triggered_desc = { trigger = { is_elf = yes has_global_variable = bel133_girdle_lifted } desc = lay.canon_girdle }
+		triggered_desc = { trigger = { is_elf = yes has_global_variable = bel132_gondolin_fallen } desc = lay.canon_gondolin }
+		triggered_desc = { trigger = { is_elf = yes has_global_variable = belalpha40_thangorodrim_fallen } desc = lay.canon_thangorodrim }
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:lay_crowned exists = scope:lay_crown house = { var:lay_tone_crown ?= flag:a } } desc = lay.crown_a }
+			triggered_desc = { trigger = { exists = scope:lay_crowned exists = scope:lay_crown house = { var:lay_tone_crown ?= flag:b } } desc = lay.crown_b }
+			desc = lay.none
+		}
+		triggered_desc = { trigger = { exists = scope:lay_wed_a exists = scope:lay_wed_b } desc = lay.wed }
+		first_valid = {
+			triggered_desc = { trigger = { house = { has_variable = lay_births var:lay_births >= 4 } } desc = lay.children_many }
+			triggered_desc = { trigger = { house = { has_variable = lay_births var:lay_births >= 1 } } desc = lay.children }
+			desc = lay.none
+		}
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:lay_foe house = { var:lay_tone_victory ?= flag:a } } desc = lay.victory_a }
+			triggered_desc = { trigger = { exists = scope:lay_foe house = { var:lay_tone_victory ?= flag:b } } desc = lay.victory_b }
+			desc = lay.none
+		}
+		triggered_desc = { trigger = { house = { has_variable = lay_wars_won var:lay_wars_won >= 3 } } desc = lay.victories }
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:lay_bane house = { var:lay_tone_defeat ?= flag:a } } desc = lay.defeat_a }
+			triggered_desc = { trigger = { exists = scope:lay_bane house = { var:lay_tone_defeat ?= flag:b } } desc = lay.defeat_b }
+			desc = lay.none
+		}
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:lay_hero exists = scope:lay_victim house = { var:lay_tone_slain ?= flag:a } } desc = lay.slain_a }
+			triggered_desc = { trigger = { exists = scope:lay_hero exists = scope:lay_victim house = { var:lay_tone_slain ?= flag:b } } desc = lay.slain_b }
+			desc = lay.none
+		}
+		first_valid = {
+			triggered_desc = { trigger = { house = { var:lay_tone_kinslaying ?= flag:a } } desc = lay.kinslaying_a }
+			triggered_desc = { trigger = { house = { var:lay_tone_kinslaying ?= flag:b } } desc = lay.kinslaying_b }
+			desc = lay.none
+		}
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:lay_captive house = { var:lay_tone_captive ?= flag:a } } desc = lay.captive_a }
+			triggered_desc = { trigger = { exists = scope:lay_captive house = { var:lay_tone_captive ?= flag:b } } desc = lay.captive_b }
+			desc = lay.none
+		}
+		first_valid = {
+			triggered_desc = { trigger = { exists = scope:lay_fallen_one house = { var:lay_tone_fallen ?= flag:a } } desc = lay.fallen_a }
+			triggered_desc = { trigger = { exists = scope:lay_fallen_one house = { var:lay_tone_fallen ?= flag:b } } desc = lay.fallen_b }
+			desc = lay.none
+		}
+		triggered_desc = { trigger = { house = { has_variable = lay_fallen var:lay_fallen >= 3 } } desc = lay.fallen_many }
+		first_valid = {
+			triggered_desc = { trigger = { house = { has_variable = lay_fallen var:lay_fallen >= 3 } } desc = lay.envoi_dim }
+			desc = lay.envoi
+		}
+	}
+	theme = dynasty
+	left_portrait = { character = root animation = personality_content }
+	right_portrait = { character = scope:lay_singer trigger = { exists = scope:lay_singer } animation = personality_compassionate }
+	immediate = { lay_gather = yes }
+	option = { name = lay.0001.a }
+}
+
+# A harper asks leave to begin. Root: a player.
+lay.0002 = {
+	type = character_event
+	title = lay.0002.t
+	desc = lay.0002.desc
+	theme = dynasty
+	left_portrait = { character = root animation = personality_content }
+	right_portrait = { character = scope:lay_singer trigger = { exists = scope:lay_singer } animation = personality_compassionate }
+	immediate = { lay_gather = yes }
+	option = {
+		name = lay.0002.a
+		custom_tooltip = lay.0002.a.tt
+		hidden_effect = {
+			house = { set_variable = { name = lay_begun value = yes } }
+			trigger_event = lay.0001
+		}
+	}
+	option = {
+		name = lay.0002.b
+		custom_tooltip = lay.0002.b.tt
+		hidden_effect = { house = { set_variable = { name = lay_declined value = yes years = 25 } } }
+	}
+}
+
+# How shall it be sung? Root: a player of the house.
+lay.0101 = {
+	type = character_event
+	title = lay.ask.t
+	desc = lay.ask.crown.desc
+	theme = dynasty
+	left_portrait = { character = root animation = thinking }
+	right_portrait = { character = scope:lay_new_crowned trigger = { exists = scope:lay_new_crowned NOT = { scope:lay_new_crowned = root } } }
+	option = {
+		name = lay.ask.crown.a
+		custom_tooltip = lay.ask.crown.a.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_crown value = flag:a } set_variable = { name = lay_crowned value = scope:lay_new_crowned } set_variable = { name = lay_crown value = scope:lay_new_crown } }
+		}
+	}
+	option = {
+		name = lay.ask.crown.b
+		custom_tooltip = lay.ask.crown.b.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_crown value = flag:b } set_variable = { name = lay_crowned value = scope:lay_new_crowned } set_variable = { name = lay_crown value = scope:lay_new_crown } }
+		}
+	}
+	option = {
+		name = lay.ask.out
+		trigger = { NOT = { scope:lay_house = { has_variable = lay_tone_crown NOT = { var:lay_tone_crown = flag:none } } } }
+		hidden_effect = { scope:lay_house = { set_variable = { name = lay_tone_crown value = flag:none } } }
+	}
+	option = {
+		name = lay.ask.keep
+		trigger = { scope:lay_house = { has_variable = lay_tone_crown NOT = { var:lay_tone_crown = flag:none } } }
+	}
+}
+
+# How shall it be sung? Root: a player of the house.
+lay.0102 = {
+	type = character_event
+	title = lay.ask.t
+	desc = lay.ask.victory.desc
+	theme = dynasty
+	left_portrait = { character = root animation = thinking }
+	right_portrait = { character = scope:lay_new_foe trigger = { exists = scope:lay_new_foe NOT = { scope:lay_new_foe = root } } }
+	option = {
+		name = lay.ask.victory.a
+		custom_tooltip = lay.ask.victory.a.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_victory value = flag:a } set_variable = { name = lay_foe value = scope:lay_new_foe } }
+		}
+	}
+	option = {
+		name = lay.ask.victory.b
+		custom_tooltip = lay.ask.victory.b.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_victory value = flag:b } set_variable = { name = lay_foe value = scope:lay_new_foe } }
+		}
+	}
+	option = {
+		name = lay.ask.out
+		trigger = { NOT = { scope:lay_house = { has_variable = lay_tone_victory NOT = { var:lay_tone_victory = flag:none } } } }
+		hidden_effect = { scope:lay_house = { set_variable = { name = lay_tone_victory value = flag:none } } }
+	}
+	option = {
+		name = lay.ask.keep
+		trigger = { scope:lay_house = { has_variable = lay_tone_victory NOT = { var:lay_tone_victory = flag:none } } }
+	}
+}
+
+# How shall it be sung? Root: a player of the house.
+lay.0103 = {
+	type = character_event
+	title = lay.ask.t
+	desc = lay.ask.defeat.desc
+	theme = dynasty
+	left_portrait = { character = root animation = thinking }
+	right_portrait = { character = scope:lay_new_bane trigger = { exists = scope:lay_new_bane NOT = { scope:lay_new_bane = root } } }
+	option = {
+		name = lay.ask.defeat.a
+		custom_tooltip = lay.ask.defeat.a.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_defeat value = flag:a } set_variable = { name = lay_bane value = scope:lay_new_bane } }
+		}
+	}
+	option = {
+		name = lay.ask.defeat.b
+		custom_tooltip = lay.ask.defeat.b.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_defeat value = flag:b } set_variable = { name = lay_bane value = scope:lay_new_bane } }
+		}
+	}
+	option = {
+		name = lay.ask.out
+		trigger = { NOT = { scope:lay_house = { has_variable = lay_tone_defeat NOT = { var:lay_tone_defeat = flag:none } } } }
+		hidden_effect = { scope:lay_house = { set_variable = { name = lay_tone_defeat value = flag:none } } }
+	}
+	option = {
+		name = lay.ask.keep
+		trigger = { scope:lay_house = { has_variable = lay_tone_defeat NOT = { var:lay_tone_defeat = flag:none } } }
+	}
+}
+
+# How shall it be sung? Root: a player of the house.
+lay.0104 = {
+	type = character_event
+	title = lay.ask.t
+	desc = lay.ask.slain.desc
+	theme = dynasty
+	left_portrait = { character = root animation = thinking }
+	right_portrait = { character = scope:lay_new_victim trigger = { exists = scope:lay_new_victim NOT = { scope:lay_new_victim = root } } }
+	option = {
+		name = lay.ask.slain.a
+		custom_tooltip = lay.ask.slain.a.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_slain value = flag:a } set_variable = { name = lay_hero value = scope:lay_new_hero } set_variable = { name = lay_victim value = scope:lay_new_victim } }
+		}
+	}
+	option = {
+		name = lay.ask.slain.b
+		custom_tooltip = lay.ask.slain.b.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_slain value = flag:b } set_variable = { name = lay_hero value = scope:lay_new_hero } set_variable = { name = lay_victim value = scope:lay_new_victim } }
+		}
+	}
+	option = {
+		name = lay.ask.out
+		trigger = { NOT = { scope:lay_house = { has_variable = lay_tone_slain NOT = { var:lay_tone_slain = flag:none } } } }
+		hidden_effect = { scope:lay_house = { set_variable = { name = lay_tone_slain value = flag:none } } }
+	}
+	option = {
+		name = lay.ask.keep
+		trigger = { scope:lay_house = { has_variable = lay_tone_slain NOT = { var:lay_tone_slain = flag:none } } }
+	}
+}
+
+# How shall it be sung? Root: a player of the house.
+lay.0105 = {
+	type = character_event
+	title = lay.ask.t
+	desc = lay.ask.kinslaying.desc
+	theme = dynasty
+	left_portrait = { character = root animation = thinking }
+	right_portrait = { character = scope:lay_new_victim trigger = { exists = scope:lay_new_victim NOT = { scope:lay_new_victim = root } } }
+	option = {
+		name = lay.ask.kinslaying.a
+		custom_tooltip = lay.ask.kinslaying.a.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_kinslaying value = flag:a }  }
+		}
+	}
+	option = {
+		name = lay.ask.kinslaying.b
+		custom_tooltip = lay.ask.kinslaying.b.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_kinslaying value = flag:b }  }
+		}
+	}
+	option = {
+		name = lay.ask.out
+		trigger = { NOT = { scope:lay_house = { has_variable = lay_tone_kinslaying NOT = { var:lay_tone_kinslaying = flag:none } } } }
+		hidden_effect = { scope:lay_house = { set_variable = { name = lay_tone_kinslaying value = flag:none } } }
+	}
+	option = {
+		name = lay.ask.keep
+		trigger = { scope:lay_house = { has_variable = lay_tone_kinslaying NOT = { var:lay_tone_kinslaying = flag:none } } }
+	}
+}
+
+# How shall it be sung? Root: a player of the house.
+lay.0106 = {
+	type = character_event
+	title = lay.ask.t
+	desc = lay.ask.captive.desc
+	theme = dynasty
+	left_portrait = { character = root animation = thinking }
+	right_portrait = { character = scope:lay_new_captive trigger = { exists = scope:lay_new_captive NOT = { scope:lay_new_captive = root } } }
+	option = {
+		name = lay.ask.captive.a
+		custom_tooltip = lay.ask.captive.a.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_captive value = flag:a } set_variable = { name = lay_captive value = scope:lay_new_captive } }
+		}
+	}
+	option = {
+		name = lay.ask.captive.b
+		custom_tooltip = lay.ask.captive.b.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_captive value = flag:b } set_variable = { name = lay_captive value = scope:lay_new_captive } }
+		}
+	}
+	option = {
+		name = lay.ask.out
+		trigger = { NOT = { scope:lay_house = { has_variable = lay_tone_captive NOT = { var:lay_tone_captive = flag:none } } } }
+		hidden_effect = { scope:lay_house = { set_variable = { name = lay_tone_captive value = flag:none } } }
+	}
+	option = {
+		name = lay.ask.keep
+		trigger = { scope:lay_house = { has_variable = lay_tone_captive NOT = { var:lay_tone_captive = flag:none } } }
+	}
+}
+
+# How shall it be sung? Root: a player of the house.
+lay.0107 = {
+	type = character_event
+	title = lay.ask.t
+	desc = lay.ask.fallen.desc
+	theme = dynasty
+	left_portrait = { character = root animation = thinking }
+	right_portrait = { character = scope:lay_new_fallen_one trigger = { exists = scope:lay_new_fallen_one NOT = { scope:lay_new_fallen_one = root } } }
+	option = {
+		name = lay.ask.fallen.a
+		custom_tooltip = lay.ask.fallen.a.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_fallen value = flag:a } set_variable = { name = lay_fallen_one value = scope:lay_new_fallen_one } }
+			scope:lay_new_fallen_one = { save_scope_as = lay_mourned }
+			trigger_event = lay.0001
+		}
+	}
+	option = {
+		name = lay.ask.fallen.b
+		custom_tooltip = lay.ask.fallen.b.tt
+		hidden_effect = {
+			scope:lay_house = { set_variable = { name = lay_tone_fallen value = flag:b } set_variable = { name = lay_fallen_one value = scope:lay_new_fallen_one } }
+			scope:lay_new_fallen_one = { save_scope_as = lay_mourned }
+			trigger_event = lay.0001
+		}
+	}
+	option = {
+		name = lay.ask.out
+		trigger = { NOT = { scope:lay_house = { has_variable = lay_tone_fallen NOT = { var:lay_tone_fallen = flag:none } } } }
+		hidden_effect = { scope:lay_house = { set_variable = { name = lay_tone_fallen value = flag:none } } }
+	}
+	option = {
+		name = lay.ask.keep
+		trigger = { scope:lay_house = { has_variable = lay_tone_fallen NOT = { var:lay_tone_fallen = flag:none } } }
+	}
+}

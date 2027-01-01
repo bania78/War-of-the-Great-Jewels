@@ -1,0 +1,4 @@
+hom_herald_over_ruled_modifier = {
+	icon = martial_positive
+	advantage = 3
+}

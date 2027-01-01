@@ -1,0 +1,4 @@
+bel38_defied_doom_opinion = {
+	opinion = -15
+	years = 20
+}

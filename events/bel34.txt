@@ -17,6 +17,8 @@ bel34.2 = {
  type = character_event theme = elven title = bel34.2.t desc = bel34.2.desc
  left_portrait = root right_portrait = character:lineoffeanor1
  option = { name = bel34.2.a
+  add_stress = minor_stress_loss
+  trigger_event = { id = hom_herald.0 days = 2 }
   add_trait = oath_of_feanor
   every_child = { limit = { is_alive = yes is_male = yes } add_trait = oath_of_feanor }
   hidden_effect = { bel34_open_exile = yes
@@ -78,7 +80,7 @@ bel34.4 = {
  left_portrait = root right_portrait = character:lineofolwe1
  option = { name = bel34.4.a
   duel = { skill = diplomacy target = character:lineofolwe1
-   25 = { min = 1 compare_modifier = { value = scope:duel_value multiplier = 1 } desc = bel23.port.yes trigger_event = bel34.5 }
+   25 = { min = 1 compare_modifier = { value = scope:duel_value multiplier = 1 } modifier = { add = -10 has_character_flag = hom_herald_defied } modifier = { add = 10 has_character_flag = hom_herald_heeded } desc = bel23.port.yes trigger_event = bel34.5 }
    75 = { desc = bel23.port.no trigger_event = bel34.6 }
   }
  }
