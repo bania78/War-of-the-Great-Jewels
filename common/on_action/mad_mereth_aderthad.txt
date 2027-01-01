@@ -1,0 +1,38 @@
+# Mereth Aderthad, the Feast of Reuniting. From the twentieth year of the Sun, Fingolfin's next feast is it:
+# an AI Fingolfin is asked to hold one each year until he does; a player is told once and chooses when.
+yearly_global_pulse = { on_actions = { mad_mereth_call } }
+mad_mereth_call = {
+	trigger = { mad_mereth_due = yes }
+	effect = {
+		character:lineoffinwe5 = {
+			if = {
+				limit = { is_ai = no NOT = { has_character_flag = mad_mereth_told } }
+				add_character_flag = mad_mereth_told
+				trigger_event = mad_mereth.1
+			}
+			else_if = {
+				limit = { is_ai = yes NOT = { exists = involved_activity } NOT = { exists = current_travel_plan } }
+				if = { limit = { NOT = { has_character_flag = feast_ai_override } } add_character_flag = { flag = feast_ai_override days = 10 } }
+				ai_attempt_to_host_activity = activity_feast
+			}
+		}
+	}
+}
+quarterly_playable_pulse = { on_actions = { mad_mereth_watch } }
+mad_mereth_watch = {
+	trigger = { this = character:lineoffinwe5 }
+	effect = {
+		if = {
+			limit = { mad_mereth_due = yes NOT = { has_character_flag = mad_mereth_declined } any_activity = { mad_mereth_candidate = yes } }
+			random_activity = { limit = { mad_mereth_candidate = yes } mad_mereth_begin = yes }
+		}
+		else_if = {
+			limit = {
+				has_global_variable = mad_mereth_held
+				NOT = { has_global_variable = mad_mereth_done }
+				NOT = { any_activity = { has_variable = mad_lore_mereth } }
+			}
+			mad_mereth_end = yes
+		}
+	}
+}

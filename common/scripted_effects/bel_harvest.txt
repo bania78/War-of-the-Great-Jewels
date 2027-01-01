@@ -148,7 +148,7 @@ bel_harvest_booked = {
    NOT = { has_variable = bel_harvest_of_eldamar }
   }
   character:lineofmanwe = { save_scope_as = host }
-  set_variable = { name = bel_harvest_of_eldamar value = yes }
+  set_variable = { name = bel_harvest_of_eldamar value = yes } set_variable = { name = mad_lore_harvest value = 1 }
   set_global_variable = { name = bel_harvest_current_feast value = this }
   set_global_variable = { name = bel_harvest_fired value = yes }
   bel_harvest_gather_lords = yes

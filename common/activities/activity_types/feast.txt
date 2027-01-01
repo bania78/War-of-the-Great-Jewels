@@ -5527,4 +5527,7 @@ activity_feast = {
 		# Struggle Catalysts
 		# fp3_struggle_catalysts_for_activities_effect = yes #LotR
 	}
+	activity_window_widgets = {
+		mad_feast_lore = "activity_plugin_widgets_summary"
+	}
 }

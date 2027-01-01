@@ -1,0 +1,2 @@
+mad_mereth_first_year = { value = global_var:bel_first_sunrise_year add = 20 }
+mad_mereth_last_year = { value = global_var:bel_first_sunrise_year add = 60 }

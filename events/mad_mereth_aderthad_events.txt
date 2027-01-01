@@ -1,0 +1,78 @@
+namespace = mad_mereth
+
+# Fingolfin, as a player: told once that the time has come.
+mad_mereth.1 = {
+	type = character_event
+	title = {
+		first_valid = {
+			triggered_desc = { trigger = { mad_mereth_again = yes } desc = mad_mereth.1.t_again }
+			desc = mad_mereth.1.t
+		}
+	}
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { mad_mereth_again = yes } desc = mad_mereth.1.desc_again }
+			desc = mad_mereth.1.desc
+		}
+	}
+	theme = feast_activity
+	left_portrait = { character = root animation = personality_honorable }
+	right_portrait = { character = character:lineoffinwe5 trigger = { NOT = { root = character:lineoffinwe5 } character:lineoffinwe5 = { is_alive = yes } } animation = personality_honorable }
+	option = {
+		name = mad_mereth.1.a
+		custom_tooltip = mad_mereth.1.a.tt
+	}
+	option = {
+		name = mad_mereth.1.b
+		add_character_flag = mad_mereth_declined
+		set_global_variable = mad_mereth_held
+		set_global_variable = mad_mereth_done
+	}
+}
+# A player among those bidden.
+mad_mereth.2 = {
+	type = character_event
+	title = mad_mereth.2.t
+	desc = mad_mereth.2.desc
+	theme = feast_activity
+	left_portrait = { character = root animation = personality_honorable }
+	right_portrait = { character = character:lineoffinwe5 animation = personality_honorable }
+	trigger = { exists = scope:mad_mereth_act }
+	option = {
+		name = mad_mereth.2.a
+		add_to_global_variable_list = { name = mad_mereth_guests target = this }
+		add_to_activity = scope:mad_mereth_act
+	}
+	option = {
+		name = mad_mereth.2.b
+		character:lineoffinwe5 = { add_opinion = { target = root modifier = mad_mereth_stayed_away_opinion } }
+	}
+}
+# Afterwards, for players who were there.
+mad_mereth.3 = {
+	type = character_event
+	title = mad_mereth.3.t
+	desc = mad_mereth.3.desc
+	theme = feast_activity
+	left_portrait = { character = root animation = happiness }
+	right_portrait = { character = character:lineoffinwe5 trigger = { NOT = { this = root } } animation = personality_honorable }
+	option = {
+		name = mad_mereth.3.a
+		custom_tooltip = mad_mereth.3.a.tt
+	}
+}
+# The host, as the feast is named.
+mad_mereth.4 = {
+	type = character_event
+	title = mad_mereth.4.t
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { mad_mereth_again = yes } desc = mad_mereth.4.desc_again }
+			desc = mad_mereth.4.desc
+		}
+	}
+	theme = feast_activity
+	left_portrait = { character = root animation = personality_honorable }
+	right_portrait = { character = character:lineoffinwe5 trigger = { NOT = { root = character:lineoffinwe5 } character:lineoffinwe5 = { is_alive = yes } } animation = personality_honorable }
+	option = { name = mad_mereth.4.a }
+}

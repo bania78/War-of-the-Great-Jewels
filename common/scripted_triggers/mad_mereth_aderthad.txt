@@ -1,0 +1,25 @@
+# The first start reaches it twenty years after the first sunrise (Grey Annals, year 20). The later start begins
+# ninety-six years after the feast, so there Fingolfin holds it again in the first years of play.
+mad_mereth_due = {
+	NOT = { has_global_variable = mad_mereth_held }
+	character:lineoffinwe5 ?= { is_alive = yes is_landed = yes is_at_war = no is_imprisoned = no }
+	OR = {
+		AND = {
+			mad_mereth_again = yes
+			current_year >= 5119
+			current_year <= 5150
+		}
+		AND = {
+			mad_mereth_again = no
+			has_global_variable = bel_first_sunrise_year
+			current_year >= mad_mereth_first_year
+			current_year <= mad_mereth_last_year
+		}
+	}
+}
+mad_mereth_again = { game_start_date = 5118.3.20 }
+# Activity scope.
+mad_mereth_candidate = {
+	has_activity_type = activity_feast
+	activity_host = character:lineoffinwe5
+}

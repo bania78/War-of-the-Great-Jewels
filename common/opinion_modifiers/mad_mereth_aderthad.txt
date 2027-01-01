@@ -1,0 +1,8 @@
+mad_mereth_league_opinion = {
+	opinion = 25
+	years = 40
+}
+mad_mereth_stayed_away_opinion = {
+	opinion = -10
+	years = 10
+}

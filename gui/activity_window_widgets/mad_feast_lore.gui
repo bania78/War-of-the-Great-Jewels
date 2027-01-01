@@ -1,0 +1,23 @@
+# One line in the activity window's summary, for two feasts only: Manwe's harvest festival and the Mereth Aderthad.
+# Hidden while an event is open, and kept to a single line so the bar never grows. The full passage is the tooltip.
+hbox = {
+	name = "mad_feast_lore"
+	datacontext = "[ActivityWindow.GetActivity]"
+	visible = "[And( Not( ActivityWindow.HasActiveEvent ), Or( GreaterThan_CFixedPoint( Activity.MakeScope.Var('mad_lore_mereth').GetValue, '(CFixedPoint)0' ), GreaterThan_CFixedPoint( Activity.MakeScope.Var('mad_lore_harvest').GetValue, '(CFixedPoint)0' ) ) )]"
+	margin_left = 15
+
+	text_single = {
+		visible = "[GreaterThan_CFixedPoint( Activity.MakeScope.Var('mad_lore_mereth').GetValue, '(CFixedPoint)0' )]"
+		text = "mad_feast_lore_mereth_short"
+		tooltip = "mad_feast_lore_mereth"
+		max_width = 360
+		align = nobaseline
+	}
+	text_single = {
+		visible = "[GreaterThan_CFixedPoint( Activity.MakeScope.Var('mad_lore_harvest').GetValue, '(CFixedPoint)0' )]"
+		text = "mad_feast_lore_harvest_short"
+		tooltip = "mad_feast_lore_harvest"
+		max_width = 360
+		align = nobaseline
+	}
+}

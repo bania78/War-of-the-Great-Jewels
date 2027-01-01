@@ -1,0 +1,54 @@
+# Activity scope: the feast that becomes the Mereth Aderthad. Marks it, and bids the guests the Grey Annals name:
+# Maedhros and Maglor, Cirdan, Thingol's two messengers, and Finrod. Thingol himself is not asked.
+mad_mereth_begin = {
+	save_scope_as = mad_mereth_act
+	set_variable = { name = mad_lore_mereth value = 1 }
+	set_global_variable = mad_mereth_held
+	activity_host = { add_to_global_variable_list = { name = mad_mereth_guests target = this } }
+		character:lineoffeanor1 ?= { mad_mereth_bid = yes }
+		character:lineoffeanor2 ?= { mad_mereth_bid = yes }
+		character:lineofcirdan ?= { mad_mereth_bid = yes }
+		character:lineofdaeron ?= { mad_mereth_bid = yes }
+		character:lineofmablung ?= { mad_mereth_bid = yes }
+		character:lineoffinarfin1 ?= { mad_mereth_bid = yes }
+	activity_host = { if = { limit = { is_ai = yes } } else = { trigger_event = mad_mereth.4 } }
+}
+# Character scope, with scope:mad_mereth_act.
+mad_mereth_bid = {
+	if = {
+		limit = {
+			is_alive = yes is_imprisoned = no is_incapable = no is_adult = yes
+			NOT = { exists = involved_activity }
+			NOT = { this = scope:mad_mereth_act.activity_host }
+		}
+		if = {	# an AI guest is brought to the hall, as at Manwe's festival: feasts can be over before a rider from Himring arrives
+			limit = { is_ai = yes is_at_war = no is_commanding_army = no NOT = { exists = current_travel_plan } }
+			add_to_global_variable_list = { name = mad_mereth_guests target = this }
+			set_location = scope:mad_mereth_act.activity_location
+			if = {
+				limit = { location = scope:mad_mereth_act.activity_location }
+				add_to_activity_without_travel = scope:mad_mereth_act
+			}
+			else = { add_to_activity = scope:mad_mereth_act }
+		}
+		else_if = { limit = { is_ai = yes } }
+		else = { trigger_event = mad_mereth.2 }
+	}
+}
+# When the feast is over: league and friendship between the host and those who came, and hope in Beleriand.
+mad_mereth_end = {
+	set_global_variable = mad_mereth_done
+	character:lineoffinwe5 = { save_scope_as = mad_mereth_host }
+	every_in_global_list = {
+		variable = mad_mereth_guests
+		limit = { is_alive = yes }
+		if = {
+			limit = { NOT = { this = scope:mad_mereth_host } }
+			add_opinion = { target = scope:mad_mereth_host modifier = mad_mereth_league_opinion }
+			scope:mad_mereth_host = { add_opinion = { target = prev modifier = mad_mereth_league_opinion } }
+		}
+		if = { limit = { is_ai = no } trigger_event = mad_mereth.3 }
+	}
+	scope:mad_mereth_host = { add_elven_hope_effect = { VALUE = medium_elven_hope_gain HOPE_EFFECT = effect_elven_hope_positive_event_choice } }
+	clear_global_variable_list = mad_mereth_guests
+}
